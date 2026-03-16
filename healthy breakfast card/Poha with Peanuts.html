@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Poha with Peanuts</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            font-family: Arial, sans-serif;
+            background:#f7faf6;
+        }
+
+        /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+ .hero p{
+            color: white;
+        }
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/poha.png") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        section{
+            background:white;
+            margin:20px;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color:#0b3d2e;
+            margin-bottom:10px;
+        }
+
+        p{
+            color:#333;
+            line-height:1.7;
+        }
+
+        ul{
+            margin-left:20px;
+        }
+
+        li{
+            margin-bottom:8px;
+        }
+
+       /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+    /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>Poha with Peanuts</h1>
+    <p>Light and Nutritious Indian Breakfast Rich in Iron</p>
+    </div>
+</div>
+
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Poha with peanuts is a popular Indian breakfast made from flattened rice,
+        peanuts, vegetables, and mild spices. It is light on the stomach, easy
+        to digest, and rich in iron and essential nutrients. This dish provides
+        instant energy and is suitable for people of all age groups.
+    </p>
+</section>
+
+<section>
+    <h2>Health Benefits of Poha with Peanuts</h2>
+    <ul>
+        <li>Rich in iron, helps prevent anemia</li>
+        <li>Easy to digest and light on the stomach</li>
+        <li>Provides quick and lasting energy</li>
+        <li>Peanuts add protein and healthy fats</li>
+        <li>Supports heart and digestive health</li>
+        <li>Helps maintain healthy metabolism</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Best Time to Eat Poha with Peanuts</h2>
+
+    <p><b>Morning:</b>  
+        Morning is the best time to eat poha with peanuts.
+        It boosts energy, improves digestion,
+        and keeps you active throughout the day.
+    </p>
+
+    <p><b>Afternoon:</b>  
+        Can be eaten as a light lunch.
+        Avoid heavy oil or extra peanuts during this time.
+    </p>
+
+    <p><b>Evening:</b>  
+        Suitable as an evening snack
+        if prepared with less oil.
+    </p>
+
+    <p><b>Night:</b>  
+        Eating poha at night is not recommended
+        as it may feel heavy and slow digestion during sleep.
+    </p>
+</section>
+
+<section>
+    <h2>Poha with Peanuts for Different Body Types</h2>
+
+    <p><b>For Overweight (Fatty) People:</b>  
+        Poha with peanuts is good for overweight people
+        when eaten in small portions.
+        Use less oil and fewer peanuts to control calories.
+    </p>
+
+    <p><b>For Slim (Thin) People:</b>  
+        Slim people can eat poha with peanuts regularly
+        to gain healthy energy.
+        Adding more peanuts increases calorie intake.
+    </p>
+</section>
+
+<section>
+    <h2>When Poha with Peanuts May Be Harmful</h2>
+    <ul>
+        <li>Too much oil increases calorie content</li>
+        <li>Excess peanuts may cause acidity</li>
+        <li>Not suitable for people with peanut allergy</li>
+        <li>Always eat fresh and warm poha</li>
+    </ul>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+</body>
+</html>

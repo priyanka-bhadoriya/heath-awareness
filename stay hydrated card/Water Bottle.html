@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Water Bottle</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            font-family: Arial, sans-serif;
+            background:#f0f7ff;
+            color:#333;
+        }
+
+        /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/botttle water.webp") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            color: white;
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        h1{
+            text-align:center;
+            color:#1e88e5;
+            margin-bottom:20px;
+        }
+
+        h2{
+            color:#0b3d2e;
+            margin-top:25px;
+        }
+
+        p{
+            line-height:1.7;
+            margin-top:10px;
+        }
+
+        ul{
+            margin-top:10px;
+            padding-left:20px;
+        }
+
+        ul li{
+            margin-bottom:8px;
+        }
+
+        .time-box{
+            background:#e3f2fd;
+            border-left:5px solid #1e88e5;
+            padding:15px;
+            margin-top:15px;
+            border-radius:6px;
+        }
+        section{
+            background:white;
+            margin:20px;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+    /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+    /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+
+    </style>
+</head>
+
+<body>
+    <header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+</header>
+
+<div class="container">
+
+   
+    <!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>Water Bottle</h1>
+                    <p>Carry water on the go to maintain hydration throughout the day.</p>
+        
+      
+    </div>
+</div>
+
+    <section>
+    <h2>Introduction</h2>
+    <p>
+        A water bottle is an easy and practical way to carry water wherever you go.
+        It helps maintain hydration throughout the day, whether at school, office,
+        gym, or while traveling. Keeping a water bottle nearby encourages regular
+        water intake and supports overall health.
+    </p>
+</section>
+    <section>
+    <h2>Health Benefits of Carrying a Water Bottle</h2>
+    <ul>
+        <li>Helps maintain proper hydration all day</li>
+        <li>Improves digestion and metabolism</li>
+        <li>Supports brain function and concentration</li>
+        <li>Prevents fatigue and headaches</li>
+        <li>Promotes healthy skin</li>
+        <li>Helps control appetite and overeating</li>
+    </ul>
+</section>
+    <section>
+    <h2>Best Time to Drink Water from a Water Bottle</h2>
+
+    <div class="time-box">
+        <p><strong>Morning:</strong><br>
+        Drinking water in the morning is very important.
+        It activates the digestive system, removes toxins,
+        and prepares the body for the day.</p>
+    </div>
+
+    <div class="time-box">
+        <p><strong>Afternoon:</strong><br>
+        In the afternoon, sipping water from a bottle
+        prevents dehydration, maintains energy levels,
+        and improves focus, especially during work or study.</p>
+    </div>
+
+    <div class="time-box">
+        <p><strong>Evening:</strong><br>
+        Drinking water in the evening helps reduce tiredness
+        and supports digestion after snacks or meals.</p>
+    </div>
+
+    <div class="time-box">
+        <p><strong>Night:</strong><br>
+        Drinking small amounts of water is fine,
+        but excessive intake at night may disturb sleep
+        due to frequent urination.</p>
+    </div>
+</section>
+    <section>
+    <h2>Water Bottle for Different Body Types</h2>
+
+    <p>
+        <strong>For Overweight (Fatty) People:</strong><br>
+        Carrying a water bottle is very helpful for overweight people.
+        Regular water intake boosts metabolism, reduces hunger,
+        and supports weight management.
+    </p>
+
+    <p>
+        <strong>For Slim (Thin) People:</strong><br>
+        Slim people should also carry a water bottle to stay hydrated,
+        improve digestion, and maintain energy levels throughout the day.
+    </p>
+</section>
+    <section>
+    <h2>When Drinking Water May Be Harmful</h2>
+    <ul>
+        <li>Drinking too much water at once can cause discomfort</li>
+        <li>Excess water intake at night may disturb sleep</li>
+        <li>Cold water immediately after meals may affect digestion</li>
+    </ul>
+</section>
+    <section>
+    <h2>Conclusion</h2>
+    <p>
+        Carrying a water bottle is a simple yet powerful habit
+        for maintaining hydration and good health. When water
+        is consumed at the right time and in the right amount,
+        it benefits both overweight and slim individuals.
+    </p>
+
+</section>
+     
+</div>
+
+    <!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+
+</body>
+</html>

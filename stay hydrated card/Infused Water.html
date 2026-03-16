@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Infused Water</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            font-family: Arial, sans-serif;
+            background:#f4fbf7;
+            color:#333;
+        }
+
+       /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/infused Water.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            color: white;
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        h1{
+            text-align:center;
+            color:#2e8b57;
+            margin-bottom:20px;
+        }
+
+        h2{
+            color:#0b3d2e;
+            margin-top:25px;
+        }
+
+        p{
+            line-height:1.7;
+            margin-top:10px;
+        }
+
+        ul{
+            margin-top:10px;
+            padding-left:20px;
+        }
+
+        ul li{
+            margin-bottom:8px;
+        }
+
+        .time-box{
+            background:#eaf7f0;
+            border-left:5px solid #2e8b57;
+            padding:15px;
+            margin-top:15px;
+            border-radius:6px;
+        }
+        section{
+            background:white;
+            margin:20px;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        
+    /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+    /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+
+    </style>
+</head>
+
+<body>
+    <header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+</header>
+
+<div class="container">
+
+   
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+     <h1>Infused Water</h1>
+                    <p>Add fruits or herbs to water for a tasty hydration boost.</p>
+     
+     
+    </div>
+</div>
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Infused water is water flavored naturally by adding fresh fruits, vegetables,
+        or herbs such as lemon, cucumber, mint, berries, or ginger. It is a healthy
+        and refreshing way to stay hydrated without adding sugar or artificial flavors.
+        Infused water improves hydration and makes drinking water more enjoyable.
+    </p>
+</section>
+<section>
+    <h2>Health Benefits of Infused Water</h2>
+    <ul>
+        <li>Improves hydration levels</li>
+        <li>Supports digestion and metabolism</li>
+        <li>Helps flush toxins from the body</li>
+        <li>Enhances skin health and glow</li>
+        <li>Boosts energy naturally</li>
+        <li>Aids in weight management</li>
+    </ul>
+</section>
+<section>
+    <h2>Best Time to Drink Infused Water</h2>
+
+    <div class="time-box">
+        <p><strong>Morning:</strong><br>
+        Drinking infused water in the morning is highly beneficial.
+        It wakes up the digestive system, improves metabolism,
+        and helps detoxify the body naturally.</p>
+    </div>
+
+    <div class="time-box">
+        <p><strong>Afternoon:</strong><br>
+        Infused water in the afternoon keeps the body cool,
+        prevents dehydration, and maintains energy levels,
+        especially during hot weather.</p>
+    </div>
+
+    <div class="time-box">
+        <p><strong>Evening:</strong><br>
+        In the evening, infused water helps reduce tiredness
+        and controls unnecessary hunger cravings.</p>
+    </div>
+
+    <div class="time-box">
+        <p><strong>Night:</strong><br>
+        Drinking too much infused water at night is not recommended
+        as it may disturb sleep and increase frequent urination.</p>
+    </div>
+</section>
+<section>
+    <h2>Infused Water for Different Body Types</h2>
+
+    <p>
+        <strong>For Overweight (Fatty) People:</strong><br>
+        Infused water is very beneficial for overweight people.
+        Lemon, cucumber, mint, or ginger infused water helps boost metabolism,
+        control appetite, and support weight loss.
+    </p>
+
+    <p>
+        <strong>For Slim (Thin) People:</strong><br>
+        Slim people can also drink infused water to stay hydrated,
+        improve digestion, and enhance nutrient absorption.
+        It does not cause weight loss if taken in balanced amounts.
+    </p>
+
+    <h2>When Infused Water May Be Harmful</h2>
+    <ul>
+        <li>Too much citrus-infused water may harm tooth enamel</li>
+        <li>Excess intake at night may disturb sleep</li>
+        <li>People with acidity should avoid strong lemon or ginger infusions</li>
+    </ul>
+</section>
+<section>
+    <h2>Conclusion</h2>
+    <p>
+        Infused water is a refreshing and healthy alternative to plain water.
+        When consumed at the right time, it improves hydration, digestion,
+        and overall health for both overweight and slim individuals.
+    </p>
+</section>
+  
+</div>
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+
+</body>
+</html>

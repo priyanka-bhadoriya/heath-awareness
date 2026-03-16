@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morning Yoga - Flexibility & Peace</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e8f5e9;
+            color: #333;
+            line-height: 1.6;
+        }
+ /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/morning yuga.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.3em;
+        }
+
+        .content {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            margin-bottom: 50px;
+        }
+
+        .section h2 {
+            color: #0b3d2e;
+            font-size: 2em;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .section p {
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+
+        .yoga-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .yoga-card {
+            background-color:white;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .yoga-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .yoga-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .yoga-card h3 {color:#0b3d2e;
+            text-align: center;
+            margin: 15px 0 10px 0;
+            font-size: 1.3em;
+        }
+
+        .yoga-card p {
+            padding: 0 15px 15px 15px;
+            text-align: center;
+            font-size: 1em;
+        }
+        div a{                                                                             text-decoration:none;
+               color:black;
+               font-size:15px;                                                                               }
+       /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+
+        ul {
+            margin-left: 20px;
+        }
+        /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+    
+</head>
+<body>
+ <header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+          <h1>Morning Yoga</h1>
+        <p>Improves flexibility, strength, and peace of mind</p>
+    </div>
+</div>
+    <div class="content">
+
+        <!-- Introduction Section -->
+        <div class="section">
+            <h2>Introduction</h2>
+            <p>Morning yoga is a practice that combines physical postures, breathing techniques, and mindfulness to start the day with energy and balance. Performing yoga in the morning helps awaken the body, improve flexibility, and calm the mind. It’s not just a workout; it’s a holistic approach to physical and mental well-being.</p>
+            <p>Starting the day with yoga helps set a positive tone, reduces stress, and prepares the body for daily activities. Even a short 15-30 minute morning routine can enhance strength, improve posture, and increase focus. Incorporating morning yoga into your lifestyle can lead to long-term health benefits for both body and mind.</p>
+        </div>
+
+        <!-- Benefits Section -->
+        <div class="section">
+            <h2>Benefits of Morning Yoga</h2>
+            <ul>
+                <li><strong>Improves Flexibility:</strong> Gentle stretching loosens muscles and joints.</li>
+                <li><strong>Enhances Strength:</strong> Builds muscle tone and core stability.</li>
+                <li><strong>Boosts Mental Clarity:</strong> Mindfulness and breathing improve focus and reduce stress.</li>
+                <li><strong>Promotes Better Posture:</strong> Strengthens back and spine alignment.</li>
+                <li><strong>Increases Energy:</strong> Activates the body and mind for a productive day.</li>
+                <li><strong>Supports Respiratory Health:</strong> Breathing exercises improve lung capacity.</li>
+            </ul>
+        </div>
+
+        <!-- Popular Morning Yoga Poses -->
+        <div class="section">
+            <h2>Popular Morning Yoga Poses</h2>
+            <p>Incorporating simple poses can make your morning routine effective and enjoyable. Common poses include:</p>
+            <ul>
+                <li><strong>Sun Salutation (Surya Namaskar):</strong> Energizes the body and stretches all major muscle groups.</li>
+                <li><strong>Cat-Cow Pose:</strong> Improves spine flexibility and relieves tension.</li>
+                <li><strong>Downward Dog:</strong> Strengthens arms and legs while stretching the back.</li>
+                <li><strong>Tree Pose:</strong> Enhances balance and focus.</li>
+                <li><strong>Child’s Pose:</strong> Calms the mind and gently stretches the back.</li>
+            </ul>
+        </div>
+
+        <!-- Yoga Gallery -->
+        <div class="section">
+            <h2>Morning Yoga Gallery</h2>
+            <div class="yoga-grid">
+                <div class="yoga-card">
+                      <a href="../morning yuga card/Sun Salutation.html">
+                    <img src="../image/Sun Salutation.jpg" alt="Sun Salutation">
+                    <h3>Sun Salutation</h3>
+                    <p>Start your day energized and stretched with this dynamic sequence.</p>
+                </div></a>
+                <div class="yoga-card">
+                      <a href="../morning yuga card/Downward Dog.html">
+                    <img src="../image/Downward Dog.jpg" alt="Downward Dog">
+                    <h3>Downward Dog</h3>
+                    <p>Strengthens the arms and legs while stretching the back.</p>
+                </div></a>
+                <div class="yoga-card">
+                      <a href="../morning yuga card/Tree Pose.html">
+                    <img src="../image/Tree Pose.jpg" alt="Tree Pose">
+                    <h3>Tree Pose</h3>
+                    <p>Enhances balance and stability, perfect for focus and calmness.</p>
+                </div></a>
+                <div class="yoga-card">
+                      <a href="../morning yuga card/Cat-Cow Pose.html">
+                    <img src="../image/Cat-Cow Pose.jpg" alt="Cat-Cow Pose">
+                    <h3>Cat-Cow Pose</h3>
+                    <p>Improves spine flexibility and relieves back tension.</p>
+                </div></a>
+                <div class="yoga-card">
+                      <a href="../morning yuga card/Child’s Pose.html">
+                    <img src="../image/Child’s Pose.jpg" alt="Child's Pose">
+                    <h3>Child’s Pose</h3>
+                    <p>Gently stretches the back and calms the mind.</p>
+                </div></a>
+                <div class="yoga-card">
+                      <a href="../morning yuga card/Seated Meditation.html">
+                    <img src="../image/Seated Meditation 3.jpg" alt="Seated Meditation">
+                    <h3>Seated Meditation</h3>
+                    <p>Focuses the mind and promotes peace before starting the day.</p>
+                </div></a>
+                <div class="yoga-card">
+                      <a href="../morning yuga card/Cobra Pose.html">
+  <img src="../image/cobra pose.jpg" alt="Cobra Pose">
+  <h3>Cobra Pose</h3>
+  <p>Opens the chest, strengthens the spine, and boosts morning energy.</p>
+</div></a>
+
+<div class="yoga-card">
+      <a href="../morning yuga card/Mountain Pose.html">
+  <img src="../image/mountain pose.jpg" alt="Mountain Pose">
+  <h3>Mountain Pose</h3>
+  <p>Improves posture and balance while promoting calmness and focus.</p>
+</div></a>
+
+            </div>
+        </div>
+
+        <!-- Fun Facts Section -->
+        <div class="section">
+            <h2>Fun Facts About Morning Yoga</h2>
+            <ul>
+                <li>Yoga has been practiced for over 5,000 years and originated in India.</li>
+                <li>Morning yoga helps regulate your circadian rhythm, promoting better sleep.</li>
+                <li>Even 10 minutes of yoga in the morning can boost mood and energy levels.</li>
+                <li>Yoga improves concentration and mental clarity throughout the day.</li>
+                <li>Consistent practice increases body awareness and reduces risk of injury.</li>
+            </ul>
+        </div>
+
+    </div>
+
+  <!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+</body>
+</html>

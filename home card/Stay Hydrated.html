@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stay Hydrated - Drink Water Daily</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e0f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+         /* ===== NAVBAR STYLE ===== */
+ 
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/stay hydrated.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.3em;
+        }
+
+        .content {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            margin-bottom: 50px;
+        }
+
+        .section h2 {
+            color:#0b3d2e;
+            font-size: 2em;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .section p {
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+
+        .hydration-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .hydration-card {
+            background-color:white;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .hydration-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .hydration-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .hydration-card h3 {color:#0b3d2e;
+            text-align: center;
+            margin: 15px 0 10px 0;
+            font-size: 1.3em;
+        }
+
+        .hydration-card p {
+            padding: 0 15px 15px 15px;
+            text-align: center;
+            font-size: 1em;
+        }
+        div a{                                                                             text-decoration:none;
+               color:black;
+               font-size:15px;                                                                               }
+       /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+
+        ul {
+            margin-left: 20px;
+        }
+        /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+   
+</head>
+<body>
+</head>
+<body>
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>Stay Hydrated</h1>
+        <p>Drink water daily for glowing skin and balance</p>
+    </div>
+</div>
+    <div class="content">
+
+        <!-- Introduction Section -->
+        <div class="section">
+            <h2>Introduction</h2>
+            <p>Water is essential for life, making up more than half of the human body. Staying hydrated is crucial for maintaining bodily functions, regulating temperature, supporting digestion, and keeping your skin healthy. Drinking enough water daily helps remove toxins, enhances energy levels, and improves concentration.</p>
+            <p>Many people underestimate the importance of hydration. Even mild dehydration can lead to fatigue, headaches, and poor skin health. Incorporating regular water intake into your daily routine can significantly improve overall well-being, promote a balanced body, and give your skin a natural glow.</p>
+        </div>
+
+        <!-- Benefits Section -->
+        <div class="section">
+            <h2>Benefits of Staying Hydrated</h2>
+            <ul>
+                <li><strong>Healthy Skin:</strong> Hydration keeps skin soft, smooth, and glowing.</li>
+                <li><strong>Improves Digestion:</strong> Water aids in breaking down food and nutrient absorption.</li>
+                <li><strong>Boosts Energy:</strong> Prevents fatigue and supports physical performance.</li>
+                <li><strong>Supports Kidney Health:</strong> Helps flush toxins and prevent kidney stones.</li>
+                <li><strong>Regulates Body Temperature:</strong> Maintains proper body heat and cooling mechanisms.</li>
+                <li><strong>Enhances Brain Function:</strong> Improves focus, mood, and mental clarity.</li>
+            </ul>
+        </div>
+
+        <!-- Tips to Stay Hydrated -->
+        <div class="section">
+            <h2>Tips to Stay Hydrated</h2>
+            <ul>
+                <li>Carry a water bottle throughout the day.</li>
+                <li>Drink a glass of water before each meal.</li>
+                <li>Eat water-rich foods like cucumbers, watermelon, and oranges.</li>
+                <li>Set reminders on your phone to drink water regularly.</li>
+                <li>Drink herbal teas or infused water for variety.</li>
+            </ul>
+        </div>
+
+        <!-- Hydration Gallery -->
+        <div class="section">
+            <h2>Hydration Gallery</h2>
+            <div class="hydration-grid">
+                <div class="hydration-card">
+                    <a href="../Stay Hydrated card/Glass of Water.html">
+                    <img src="../image/Glass of Water.jpg" alt="Glass of Water">
+                    <h3>Glass of Water</h3>
+                    <p>A simple and effective way to start your hydration routine.</p>
+                </div></a>
+                <div class="hydration-card">
+                     <a href="../Stay Hydrated card/Infused Water.html">
+                    <img src="../image/Infused Water.jpg" alt="Infused Water">
+                    <h3>Infused Water</h3>
+                    <p>Add fruits or herbs to water for a tasty hydration boost.</p>
+                </div></a>
+                <div class="hydration-card">
+                     <a href="../Stay Hydrated card/Water Bottle.html">
+                    <img src="../image/Water Bottle.jpg" alt="Water Bottle">
+                    <h3>Water Bottle</h3>
+                    <p>Carry water on the go to maintain hydration throughout the day.</p>
+                </div></a>
+                <div class="hydration-card">
+                     <a href="../Stay Hydrated card/Cucumber Water.html">
+                    <img src="../image/Cucumber Water.jpg" alt="Cucumber Water">
+                    <h3>Cucumber Water</h3>
+                    <p>Refreshing and cooling drink for skin health and balance.</p>
+                </div></a>
+                <div class="hydration-card">
+                     <a href="../Stay Hydrated card/Water-Rich Foods.html">
+                    <img src="../image/Water-Rich Foods.jpg" alt="Watermelon">
+                    <h3>Water-Rich Foods</h3>
+                    <p>Fruits like watermelon and oranges contribute to hydration.</p>
+                </div></a>
+                <div class="hydration-card">
+                     <a href="../Stay Hydrated card/Morning Hydration.html">
+                    <img src="../image/Morning Hydration.jpg" alt="Morning Hydration">
+                    <h3>Morning Hydration</h3>
+                    <p>Starting your day with water sets the tone for proper hydration.</p>
+                </div></a>
+                <div class="hydration-card">
+                     <a href="../Stay Hydrated card/Coconut Water.html">
+  <img src="../image/coconut water.jpg" alt="Coconut Water">
+  <h3>Coconut Water</h3>
+  <p>Natural electrolyte-rich drink that keeps the body hydrated and refreshed.</p>
+</div></a>
+
+<div class="hydration-card">
+     <a href="../Stay Hydrated card/Lemon Water.html">
+  <img src="../image/Lemon water.jpg" alt="Lemon Water">
+  <h3>Lemon Water</h3>
+  <p>Boosts hydration, aids digestion, and supports detox in a natural way.</p>
+</div></a>
+
+            </div>
+        </div>
+
+        <!-- Fun Facts Section -->
+        <div class="section">
+            <h2>Fun Facts About Water</h2>
+            <ul>
+                <li>The human body is made up of approximately 60% water.</li>
+                <li>Drinking water before meals can help control appetite and support weight management.</li>
+                <li>Even mild dehydration can affect mood, energy, and concentration.</li>
+                <li>Water regulates body temperature through sweating and respiration.</li>
+                <li>Hydration supports the elimination of toxins and promotes kidney function.</li>
+            </ul>
+        </div>
+
+    </div>
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+
+</body>
+</html>

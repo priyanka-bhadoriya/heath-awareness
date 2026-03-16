@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Stretching Exercises</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f7fcfb;
+            color: #333;
+            line-height: 1.7;
+        }
+ /* ===== NAVBAR STYLE ===== */
+ /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+ .hero p{
+            color: white;
+        }
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/Stretching Exercises.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        
+
+        section {
+            background: #ffffff;
+            margin: 25px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {  text-align:center ;
+            color:#0b3d2e;
+            margin-bottom: 10px;
+        }
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        ul {
+            margin-left: 25px;
+        }
+
+       /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+     .hero p{
+            color: white;
+        }
+        /* ================= MEDIA QUERY ================= */
+
+/* Tablet */
+
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+}
+
+nav ul{
+    gap:20px;
+}
+
+.hero{
+    height:350px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:20px;
+    padding:25px;
+}
+
+}
+
+/* Mobile */
+
+@media (max-width:600px){
+
+header{
+    flex-direction:column;
+    text-align:center;
+    padding:15px;
+}
+
+nav ul{
+    flex-direction:column;
+    gap:12px;
+    margin-top:10px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:15px;
+    padding:20px;
+}
+
+h2{
+    font-size:22px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+      <h1>Stretching Exercises</h1>
+    <p>Reducing Muscle Stiffness and Preventing Workout Injuries</p>
+    </div>
+</div>
+
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Stretching is an important form of physical activity that helps improve
+        flexibility and reduce muscle stiffness.
+        It prepares the body for exercise and helps muscles recover after workouts.
+    </p>
+    <p>
+        Regular stretching keeps muscles relaxed, improves posture,
+        and reduces the risk of injuries during physical activities.
+    </p>
+    <img src="../image/Stretching Exercises.jpg" alt="Stretching Exercise" height="250px">
+</section>
+
+<section>
+    <h2>What is Stretching?</h2>
+    <p>
+        Stretching involves gently lengthening muscles and tendons
+        to improve flexibility and range of motion.
+        It can be done before and after workouts or as a separate activity.
+    </p>
+    <p>
+        Stretching helps maintain healthy muscles and joints,
+        allowing the body to move freely and efficiently.
+    </p>
+    <img src="../image/What is Stretching.jpg" alt="Flexibility Training" height="250px">
+</section>
+
+<section>
+    <h2>Types of Stretching</h2>
+    <ul>
+        <li><strong>Static Stretching:</strong> Holding a stretch for 15–30 seconds</li>
+        <li><strong>Dynamic Stretching:</strong> Controlled movements that prepare muscles</li>
+        <li><strong>Ballistic Stretching:</strong> Uses bouncing movements (not recommended for beginners)</li>
+        <li><strong>Active Stretching:</strong> Stretching using muscle strength</li>
+        <li><strong>Passive Stretching:</strong> Stretching with external support</li>
+    </ul>
+    <img src="../image/Types of Stretching.jpg" alt="Types of Stretching" height="250px">
+</section>
+
+<section>
+    <h2>Benefits of Stretching</h2>
+    <ul>
+        <li>Reduces muscle stiffness and soreness</li>
+        <li>Prevents injuries during workouts</li>
+        <li>Improves flexibility and range of motion</li>
+        <li>Enhances posture and body alignment</li>
+        <li>Improves blood circulation</li>
+        <li>Promotes relaxation and reduces stress</li>
+    </ul>
+    <img src="../image/Benefits of Stretching.jpg" alt="Stretching Benefits" height="250px">
+</section>
+
+<section>
+    <h2>Importance of Stretching</h2>
+    <p>
+        Stretching is essential for keeping muscles healthy and flexible.
+        It helps the body move smoothly and improves performance during exercise.
+    </p>
+    <p>
+        Regular stretching reduces the risk of muscle strain,
+        joint pain, and long-term injuries, making workouts safer and more effective.
+    </p>
+</section>
+
+<section>
+    <h2>Conclusion</h2>
+    <p>
+        Stretching is a simple yet powerful exercise that reduces muscle stiffness
+        and prevents injuries during workouts.
+        Including stretching in a daily fitness routine improves flexibility,
+        supports muscle recovery, and promotes overall physical well-being.
+    </p>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+</body>
+</html>

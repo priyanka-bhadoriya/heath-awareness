@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pilates Exercise</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f8f9fc;
+            color: #333;
+            line-height: 1.7;
+        }
+
+         /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+ .hero p{
+            color: white;
+        }
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/Pilates.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        section {
+            background: #ffffff;
+            margin: 25px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #0b3d2e;
+            margin-bottom: 10px;
+        }
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        ul {
+            margin-left: 25px;
+        }
+
+          /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+    /* ================= MEDIA QUERY ================= */
+
+/* Tablet */
+
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+}
+
+nav ul{
+    gap:20px;
+}
+
+.hero{
+    height:350px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:20px;
+    padding:25px;
+}
+
+}
+
+/* Mobile */
+
+@media (max-width:600px){
+
+header{
+    flex-direction:column;
+    text-align:center;
+    padding:15px;
+}
+
+nav ul{
+    flex-direction:column;
+    gap:12px;
+    margin-top:10px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:15px;
+    padding:20px;
+}
+
+h2{
+    font-size:22px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+       <h1>Pilates</h1>
+    <p>Improving Core Strength, Posture, and Flexibility</p>
+    </div>
+</div>
+
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Pilates is a low-impact exercise system that focuses on controlled movements,
+        breathing, and body awareness. It helps strengthen the core muscles,
+        improve posture, and increase flexibility.
+    </p>
+    <p>
+        Pilates is suitable for people of all ages and fitness levels.
+        It is commonly used for fitness, rehabilitation, and injury prevention.
+    </p>
+    <img src="../img/pil.jpg" alt="Pilates Exercise" height="250px">
+</section>
+
+<section>
+    <h2>What is Pilates?</h2>
+    <p>
+        Pilates is a form of exercise developed by Joseph Pilates.
+        It emphasizes slow, precise movements that engage the core muscles,
+        including the abdomen, lower back, hips, and pelvis.
+    </p>
+    <p>
+        Pilates improves coordination, balance, and body alignment
+        while reducing physical stress on joints.
+    </p>
+    <img src="../img/pil1.jpg" alt="Pilates Training" height="250px">
+</section>
+
+<section>
+    <h2>Types of Pilates</h2>
+    <ul>
+        <li><strong>Mat Pilates:</strong> Performed on a mat using body weight</li>
+        <li><strong>Reformer Pilates:</strong> Uses special equipment with springs</li>
+        <li><strong>Clinical Pilates:</strong> Used for injury recovery and rehabilitation</li>
+        <li><strong>Classical Pilates:</strong> Traditional exercises in a fixed order</li>
+        <li><strong>Contemporary Pilates:</strong> Modern variation with updated movements</li>
+    </ul>
+    <img src="../img/pil2.jpg" alt="Types of Pilates" height="250px">
+</section>
+
+<section>
+    <h2>Benefits of Pilates</h2>
+    <ul>
+        <li>Strengthens core muscles</li>
+        <li>Improves posture and body alignment</li>
+        <li>Enhances flexibility and balance</li>
+        <li>Reduces back pain and muscle tension</li>
+        <li>Improves breathing and relaxation</li>
+        <li>Supports injury prevention and recovery</li>
+    </ul>
+    <img src="../img/pil3.jpg" alt="Pilates Benefits" height="250px">
+</section>
+
+<section>
+    <h2>Importance of Pilates</h2>
+    <p>
+        Pilates helps build a strong and stable core,
+        which supports the spine and improves daily movements.
+        It is especially beneficial for people with back pain or poor posture.
+    </p>
+    <p>
+        Regular Pilates practice improves overall physical fitness,
+        mental focus, and body control.
+    </p>
+</section>
+
+<section>
+    <h2>Conclusion</h2>
+    <p>
+        Pilates is a powerful exercise method that improves core strength,
+        posture, and flexibility through controlled movements.
+        Practicing Pilates regularly helps maintain physical balance,
+        prevent injuries, and promote a healthy lifestyle.
+    </p>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nuts & Seeds</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #fffaf3;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/nuts & seeds.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+        section {
+            background: #ffffff;
+            margin: 25px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color:#0b3d2e;
+            margin-bottom: 10px;
+        }
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        ul {
+            margin-left: 25px;
+        }
+
+       /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+         .hero p{
+            color: white;
+        }
+        /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+       <h1>Nuts & Seeds</h1>
+    <p>Boosting Energy and Heart Health with Natural Nutrition</p>
+    </div>
+</div>
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Nuts and seeds are small but powerful foods packed with healthy fats,
+        fiber, vitamins, and minerals. They provide long-lasting energy
+        and support overall health.
+    </p>
+    <p>
+        Including nuts and seeds in a daily diet helps improve heart health,
+        brain function, and immunity. They are easy to eat and can be added
+        to meals or snacks.
+    </p>
+    <img src="../img/nut.jpg" alt="Nuts and Seeds" height="250px">
+</section>
+
+<section>
+    <h2>What are Nuts & Seeds?</h2>
+    <p>
+        Nuts are hard-shelled fruits that contain a nutritious kernel,
+        while seeds are the edible reproductive parts of plants.
+    </p>
+    <p>
+        Both nuts and seeds are rich in healthy fats, plant-based protein,
+        and essential minerals like magnesium, zinc, and iron.
+    </p>
+    <img src="../img/nut1.jpg" alt="Healthy Nuts" height="250px">
+</section>
+
+<section>
+    <h2>Types of Nuts & Seeds</h2>
+    <ul>
+        <li><strong>Almonds:</strong> Rich in vitamin E and good for skin and heart</li>
+        <li><strong>Walnuts:</strong> Support brain health and reduce inflammation</li>
+        <li><strong>Cashews:</strong> Provide energy and support bone health</li>
+        <li><strong>Peanuts:</strong> High in protein and healthy fats</li>
+        <li><strong>Chia Seeds:</strong> Rich in fiber and omega-3 fatty acids</li>
+        <li><strong>Flax Seeds:</strong> Improve digestion and heart health</li>
+        <li><strong>Pumpkin Seeds:</strong> High in zinc and magnesium</li>
+        <li><strong>Sunflower Seeds:</strong> Boost immunity and energy levels</li>
+    </ul>
+    <img src="../img/nut2.jpg" alt="Types of Nuts and Seeds" height="250px">
+</section>
+
+<section>
+    <h2>Benefits of Nuts & Seeds</h2>
+    <ul>
+        <li>Provide healthy fats for heart health</li>
+        <li>Boost energy and stamina</li>
+        <li>Improve digestion due to high fiber</li>
+        <li>Support brain and nervous system</li>
+        <li>Help control weight by keeping you full</li>
+        <li>Strengthen immunity and bones</li>
+    </ul>
+    <img src="../img/nut4.jpg" alt="Benefits of Nuts" height="250px">
+</section>
+
+<section>
+    <h2>Importance of Nuts & Seeds</h2>
+    <p>
+        Nuts and seeds are an important part of a balanced diet.
+        They help reduce the risk of heart disease
+        and provide essential nutrients for daily activities.
+    </p>
+    <p>
+        Regular consumption in moderate amounts
+        supports long-term health and overall well-being.
+    </p>
+</section>
+
+<section>
+    <h2>Conclusion</h2>
+    <p>
+        Nuts and seeds are natural superfoods that boost energy,
+        improve heart health, and support overall fitness.
+        Adding a variety of nuts and seeds to your diet
+        helps maintain a healthy and active lifestyle.
+    </p>
+</section>
+
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+</body>
+</html>

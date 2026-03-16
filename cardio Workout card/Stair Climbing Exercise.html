@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Stair Climbing Exercise</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            font-family: Arial, sans-serif;
+            background:#eef2f3;
+        }
+ /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+ .hero p{
+            color: white;
+        }
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/Stair Climbing Exercise.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        section{
+            background:white;
+            margin:20px;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color:#0b3d2e;
+            margin-bottom:10px;
+        }
+
+        p{
+            color:#333;
+            line-height:1.7;
+        }
+
+        ul{
+            margin-left:20px;
+        }
+
+        li{
+            margin-bottom:8px;
+        }
+
+        /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+    
+/* ================= MEDIA QUERY ================= */
+
+/* Tablet */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+}
+
+nav ul{
+    gap:20px;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+/* Mobile */
+@media (max-width:768px){
+
+header{
+    flex-direction:column;
+    gap:15px;
+    padding:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:30px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+footer{
+    font-size:16px;
+}
+
+}
+
+/* Small Mobile */
+@media (max-width:480px){
+
+.logo{
+    font-size:20px;
+}
+
+nav ul li a{
+    font-size:14px;
+}
+
+.hero{
+    height:200px;
+}
+
+.hero-content h1{
+    font-size:24px;
+}
+
+.hero-content p{
+    font-size:14px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+}
+
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+         <h1>Stair Climbing Exercise</h1>
+    <p>High-Intensity Cardio for Strong Legs and Fast Calorie Burn</p>
+    </div>
+</div>
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Stair climbing is an intense cardio exercise that involves walking or running
+        up and down stairs. It is a simple yet powerful workout that strengthens the
+        lower body and improves cardiovascular fitness. Stair climbing can be done
+        anywhere and does not require special equipment.
+    </p>
+</section>
+
+<section>
+    <h2>Health Benefits of Stair Climbing</h2>
+    <ul>
+        <li>Strengthens legs, hips, and glutes</li>
+        <li>Burns calories quickly</li>
+        <li>Improves heart and lung health</li>
+        <li>Boosts stamina and endurance</li>
+        <li>Helps in weight loss</li>
+        <li>Improves balance and coordination</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Best Time to Do Stair Climbing</h2>
+
+    <p><b>Morning:</b>  
+        Morning stair climbing is highly beneficial.
+        It boosts metabolism, increases energy,
+        and keeps the body active throughout the day.
+    </p>
+
+    <p><b>Afternoon:</b>  
+        Afternoon is also a good time when the body
+        is fully warmed up. Make sure to stay hydrated.
+    </p>
+
+    <p><b>Evening:</b>  
+        Evening stair climbing helps relieve stress
+        and improves mood after a long day.
+    </p>
+
+    <p><b>Night:</b>  
+        Late-night stair climbing is not recommended
+        as it may cause fatigue and disturb sleep.
+    </p>
+</section>
+
+<section>
+    <h2>Stair Climbing for Different Body Types</h2>
+
+    <p><b>For Overweight (Fatty) People:</b>  
+        Stair climbing is very effective for overweight people
+        as it burns a high number of calories.
+        Beginners should start slowly to avoid knee strain.
+    </p>
+
+    <p><b>For Slim (Thin) People:</b>  
+        Slim people can do stair climbing to improve leg strength,
+        stamina, and overall cardiovascular fitness.
+    </p>
+</section>
+
+<section>
+    <h2>When Stair Climbing Can Be Harmful</h2>
+    <ul>
+        <li>May cause knee pain if done excessively</li>
+        <li>Not suitable for people with joint problems</li>
+        <li>Improper posture can lead to muscle strain</li>
+        <li>Warm-up and proper shoes are important</li>
+    </ul>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+
+</body>
+</html>

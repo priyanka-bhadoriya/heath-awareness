@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy Breakfast - Start Your Day Right</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fffaf0;
+            color: #333;
+            line-height: 1.6;
+        }
+ /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/healthy breackfast.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        } 
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.3em;
+        }
+
+        .content {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            margin-bottom: 50px;
+        }
+
+        .section h2 {
+            color:#0b3d2e;
+            font-size: 2em;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .section p {
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+
+        .breakfast-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .breakfast-card {
+            background-color:white;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .breakfast-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .breakfast-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .breakfast-card h3 {color:#0b3d2e;
+            text-align: center;
+            margin: 15px 0 10px 0;
+            font-size: 1.3em;
+        }
+
+        .breakfast-card p {
+            padding: 0 15px 15px 15px;
+            text-align: center;
+            font-size: 1em;
+        }
+        div a{                                                                             text-decoration:none;
+               color:black;
+               font-size:15px;                                                                               }
+       /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+
+        ul {
+            margin-left: 20px;
+        }
+        /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+    
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+   
+    <!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>Healthy Breakfast</h1>
+        <p>Start your day with a balanced, nutritious meal.</p>
+    </div>
+</div>
+
+    <div class="content">
+
+        <!-- Introduction Section -->
+        <div class="section">
+            <h2>Introduction</h2>
+            <p>Breakfast is often called the most important meal of the day, and for good reason. A healthy breakfast provides the essential nutrients and energy needed to kickstart your day. It improves concentration, keeps you full, and supports a healthy metabolism. Choosing the right combination of protein, fiber, vitamins, and minerals can make your morning more productive and your day healthier.</p>
+            <p>Skipping breakfast can lead to fatigue, poor concentration, and overeating later in the day. Therefore, a balanced breakfast should include a variety of food groups such as whole grains, fruits, vegetables, lean protein, and healthy fats. Eating a healthy breakfast not only fuels your body but also sets the tone for making better dietary choices throughout the day.</p>
+        </div>
+
+        <!-- Benefits Section -->
+        <div class="section">
+            <h2>Benefits of a Healthy Breakfast</h2>
+            <ul>
+                <li><strong>Boosts Energy:</strong> Provides fuel for your body and brain to start the day.</li>
+                <li><strong>Improves Concentration:</strong> Helps in better focus and memory throughout the morning.</li>
+                <li><strong>Supports Weight Management:</strong> Prevents overeating and cravings later in the day.</li>
+                <li><strong>Maintains Blood Sugar Levels:</strong> Keeps glucose levels stable and avoids sudden energy crashes.</li>
+                <li><strong>Enhances Nutrient Intake:</strong> Ensures you get vitamins, minerals, and fiber essential for health.</li>
+            </ul>
+        </div>
+
+        <!-- Types of Healthy Breakfast -->
+        <div class="section">
+            <h2>Types of Healthy Breakfast Foods</h2>
+            <p>A variety of foods can be combined to create a nutritious breakfast. Some popular options include:</p>
+            <ul>
+                <li><strong>Whole Grains:</strong> Oats, whole wheat bread, quinoa, brown rice.</li>
+                <li><strong>Fruits:</strong> Bananas, berries, apples, oranges for natural sweetness and vitamins.</li>
+                <li><strong>Vegetables:</strong> Spinach, tomatoes, bell peppers for extra nutrients.</li>
+                <li><strong>Proteins:</strong> Eggs, yogurt, milk, nuts, seeds for sustained energy.</li>
+                <li><strong>Healthy Fats:</strong> Avocado, nuts, olive oil for heart health.</li>
+            </ul>
+        </div>
+
+        <!-- Breakfast Gallery -->
+        <div class="section">
+            <h2>Breakfast Ideas Gallery</h2>
+            <div class="breakfast-grid">
+                <div class="breakfast-card">
+                    <a href="../healthy breakfast card/Oatmeal with Fruits.html">
+
+                    <img src="../image/Oatmeal with Fruits 3.jpg" alt="Oatmeal with Fruits">
+                    <h3>Oatmeal with Fruits</h3>
+                    <p>High in fiber, keeps you full, and rich in vitamins.</p>
+                </div></a>
+                <div class="breakfast-card">
+                    <a href="../healthy breakfast card/Smoothie Bowl.html">
+                    <img src="../image/Smoothie Bowl.jpg" alt="Smoothie Bowl">
+                    <h3>Smoothie Bowl</h3>
+                    <p>Blend of fruits and greens for energy and antioxidants.</p>
+                </div></a>
+                <div class="breakfast-card">
+                    <a href="../healthy breakfast card/Egg & Veggie Toast.html">
+                    <img src="../image/Egg & Veggie Toast.jpg" alt="Egg and Veggie Toast">
+                    <h3>Egg & Veggie Toast</h3>
+                    <p>Protein-rich breakfast with fresh vegetables.</p>
+                </div></a>
+                <div class="breakfast-card">
+                    <a href="../healthy breakfast card/Yogurt with Nuts.html">
+                    <img src="../image/Yogurt with Nuts.jpg" alt="Yogurt with Nuts">
+                    <h3>Yogurt with Nuts</h3>
+                    <p>Provides probiotics and healthy fats for digestion and energy.</p>
+                </div></a>
+                <div class="breakfast-card">
+                    <a href="../healthy breakfast card/Avocado Toast.html">
+                    <img src="../image/Avocado Toast.jpg" alt="Avocado Toast">
+                    <h3>Avocado Toast</h3>
+                    <p>Healthy fats and fiber, keeps you satisfied for hours.</p>
+                </div></a>
+                <div class="breakfast-card">
+                    <a href="../healthy breakfast card/Pancakes with Fruits.html">
+                    <img src="../image/Pancakes with Fruits.jpg" alt="Pancakes with Fruits">
+                    <h3>Pancakes with Fruits</h3>
+                    <p>Delicious and nutritious when made with whole grains and fresh fruits.</p>
+                </div></a>
+                <div class="breakfast-card">
+                    <a href="../healthy breakfast card/Poha with Peanuts.html">
+  <img src="../image/poha.jpg" alt="Poha with Peanuts">
+  <h3>Poha with Peanuts</h3>
+  <p>Light and nutritious Indian breakfast rich in iron and easy to digest.</p>
+</div></a>
+
+<div class="breakfast-card">
+    <a href="../healthy breakfast card/Vegetable Omelette.html">
+  <img src="../image/vegetable omelette.jpg" alt="Vegetable Omelette">
+  <h3>Vegetable Omelette</h3>
+  <p>Protein-packed breakfast loaded with fresh vegetables for lasting energy.</p>
+</div></a>
+
+
+            </div>
+
+        </div>
+
+        <!-- Fun Facts Section -->
+        <div class="section">
+            <h2>Fun Facts About Breakfast</h2>
+            <ul>
+                <li>People who eat breakfast regularly are more likely to maintain a healthy weight.</li>
+                <li>Oats were first cultivated over 2,000 years ago and are still a breakfast favorite.</li>
+                <li>Smoothies became popular in the 1930s in the USA as a quick, healthy breakfast.</li>
+                <li>Eating eggs in the morning can help keep you full longer due to high protein content.</li>
+                <li>Breakfast is known to improve mood and reduce stress levels throughout the day.</li>
+            </ul>
+        </div>
+
+    </div>
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+
+</body>
+</html>

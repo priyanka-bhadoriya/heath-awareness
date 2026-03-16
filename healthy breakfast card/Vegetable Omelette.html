@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vegetable Omelette</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            font-family: Arial, sans-serif;
+            background:#f8f9f7;
+        }
+
+        /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+ .hero p{
+            color: white;
+        }
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/veg omelette.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        section{
+            background:white;
+            margin:20px;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color:#0b3d2e;
+            margin-bottom:10px;
+        }
+
+        p{
+            color:#333;
+            line-height:1.7;
+        }
+
+        ul{
+            margin-left:20px;
+        }
+
+        li{
+            margin-bottom:8px;
+        }
+
+       /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+    /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>Vegetable Omelette</h1>
+    <p>Protein-Packed Breakfast with Fresh Vegetables for Lasting Energy</p>
+    </div>
+</div>
+
+<section>
+    <h2>Introduction</h2>
+    <p>
+        A vegetable omelette is a healthy and protein-rich breakfast made
+        with eggs and fresh vegetables such as onions, tomatoes, spinach,
+        capsicum, and mushrooms. It provides essential nutrients, keeps
+        you full for a long time, and supports muscle and energy levels.
+    </p>
+</section>
+
+<section>
+    <h2>Health Benefits of Vegetable Omelette</h2>
+    <ul>
+        <li>High in protein, supports muscle strength</li>
+        <li>Provides vitamins and minerals from vegetables</li>
+        <li>Keeps you full and controls hunger</li>
+        <li>Boosts energy and metabolism</li>
+        <li>Supports brain and heart health</li>
+        <li>Helps maintain healthy body weight</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Best Time to Eat Vegetable Omelette</h2>
+
+    <p><b>Morning:</b>  
+        Morning is the best time to eat a vegetable omelette.
+        It provides long-lasting energy and improves focus.
+    </p>
+
+    <p><b>Afternoon:</b>  
+        Can be eaten as a light lunch or post-workout meal.
+        Use minimal oil to keep it healthy.
+    </p>
+
+    <p><b>Evening:</b>  
+        Works well as a healthy evening snack
+        instead of fried foods.
+    </p>
+
+    <p><b>Night:</b>  
+        Eating omelette late at night is not recommended
+        because protein takes longer to digest
+        and may disturb sleep.
+    </p>
+</section>
+
+<section>
+    <h2>Vegetable Omelette for Different Body Types</h2>
+
+    <p><b>For Overweight (Fatty) People:</b>  
+        Vegetable omelette is an excellent option when prepared
+        with less oil and more vegetables.
+        It helps control calories and supports weight loss.
+    </p>
+
+    <p><b>For Slim (Thin) People:</b>  
+        Slim people can eat vegetable omelette regularly
+        to build muscle and strength.
+        Adding cheese or extra eggs increases calorie intake.
+    </p>
+</section>
+
+<section>
+    <h2>When Vegetable Omelette May Be Harmful</h2>
+    <ul>
+        <li>Excess oil increases unhealthy fats</li>
+        <li>Overeating eggs may cause digestion issues</li>
+        <li>Not suitable for people with egg allergy</li>
+        <li>Always cook eggs properly</li>
+    </ul>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+</body>
+</html>

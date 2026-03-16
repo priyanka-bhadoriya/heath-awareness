@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Whole Grains</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f8f5f2;
+            color: #333;
+            line-height: 1.7;
+        }
+
+ /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+ .hero p{
+            color: white;
+        }
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/Whole Grains.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+        section {
+            background: #ffffff;
+            margin: 25px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color:#0b3d2e ;
+            margin-bottom: 10px;                                
+            text-align: center;
+        }
+        .heading {
+            color:white  ;
+            margin-bottom: 10px;
+        }
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        ul {
+            margin-left: 25px;
+        }
+/* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+    /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+       <h2 class="heading">whole Grains</h2>
+  <p>
+          Provide energy, fiber, and help maintain a healthy digestive system.
+        </p>
+    </div>
+</div>
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Whole grains are an important part of a healthy diet.
+        They contain all parts of the grain kernel — the bran, germ, and endosperm —
+        which provide essential nutrients and energy.
+    </p>
+    <p>
+        Unlike refined grains, whole grains retain their natural fiber,
+        vitamins, and minerals. Including whole grains in daily meals
+        helps maintain good digestion and overall health.
+    </p>
+    <img src="../image/Whole Grains.jpg" alt="Whole Grains" height="250px">
+</section>
+
+<section>
+    <h2>Nutritional Value of Whole Grains</h2>
+    <p>
+        Whole grains are rich in complex carbohydrates, dietary fiber,
+        and essential nutrients that support body functions.
+    </p>
+    <ul>
+        <li><strong>Fiber:</strong> Improves digestion and prevents constipation</li>
+        <li><strong>Energy:</strong> Provides long-lasting energy</li>
+        <li><strong>Vitamins:</strong> B vitamins support metabolism</li>
+        <li><strong>Minerals:</strong> Iron, magnesium, and selenium</li>
+        <li><strong>Antioxidants:</strong> Protect cells from damage</li>
+    </ul>
+    <img src="../image/Nutritional Value of Whole Grains.jpg" alt="Grain Nutrition" height="250px">
+</section>
+
+<section>
+    <h2>Types of Whole Grains</h2>
+    <ul>
+        <li><strong>Wheat:</strong> Whole wheat bread, chapati, and pasta</li>
+        <li><strong>Brown Rice:</strong> Rich in fiber and minerals</li>
+        <li><strong>Oats:</strong> Helps reduce cholesterol levels</li>
+        <li><strong>Barley:</strong> Supports digestion and heart health</li>
+        <li><strong>Millets:</strong> Jowar, bajra, ragi – gluten-free and nutritious</li>
+        <li><strong>Quinoa:</strong> High in protein and fiber</li>
+    </ul>
+    <img src="../image/Types of Whole Grains.jpg" alt="Types of Whole Grains" height="250px">
+</section>
+
+<section>
+    <h2>Health Benefits of Whole Grains</h2>
+    <ul>
+        <li>Improves digestive health</li>
+        <li>Provides sustained energy throughout the day</li>
+        <li>Helps maintain healthy body weight</li>
+        <li>Reduces the risk of heart disease</li>
+        <li>Controls blood sugar levels</li>
+        <li>Supports overall well-being</li>
+    </ul>
+    <img src="../image/Health Benefits of Whole Grains.jpg" alt="Healthy Lifestyle" height="250px">
+</section>
+
+<section>
+    <h2>Whole Grains in Daily Diet</h2>
+    <p>
+        Including whole grains in daily meals is simple and beneficial.
+        Replace refined grains with whole-grain alternatives for better health.
+    </p>
+    <ul>
+        <li>Choose whole wheat bread instead of white bread</li>
+        <li>Eat oats or whole grain cereals for breakfast</li>
+        <li>Include brown rice or millets in meals</li>
+        <li>Add barley or quinoa to salads and soups</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Conclusion</h2>
+    <p>
+        Whole grains are a powerhouse of nutrition.
+        They provide energy, fiber, and essential nutrients that help
+        maintain a healthy digestive system and overall health.
+        Making whole grains a regular part of the diet supports a
+        balanced and active lifestyle.
+    </p>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+</body>
+</html>

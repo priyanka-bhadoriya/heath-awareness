@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About Us | Health Awareness</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#f6f6f6;
+  color:#333;
+}
+
+ /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+/* HERO */
+.hero{
+  background:
+    linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+    url("../img/about.jpg");
+  background-size:cover;
+  background-position:center;
+  padding:90px 20px;
+  text-align:;
+  color:#fff;
+}
+
+.hero h1{
+  font-size:42px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  font-size:18px;
+}
+
+/* ABOUT SECTION */
+.about{
+  max-width:1100px;
+  margin:60px auto;
+  padding:0 20px;
+  display:flex;
+  gap:40px;
+  align-items:center;
+}
+
+.about img{
+  width:45%;
+  border-radius:10px;
+}
+
+.about-text h2{
+  color:#0f3d2e;
+  margin-bottom:15px;
+}
+div a{                                                                             text-decoration:none;
+   color:black;
+   font-size:15px;                                                                               }
+.about-text p{
+  line-height:1.7;
+  margin-bottom:12px;
+}
+
+/* MISSION VISION */
+.mission{
+  background:#fff;
+  padding:50px 20px;
+}
+
+.mission-box{
+  max-width:1100px;
+  margin:auto;
+  display:flex;
+  gap:30px;
+}
+
+.box{
+  background:#f2f7f5;
+  padding:25px;
+  border-radius:8px;
+  flex:1;
+}
+
+.box h3{
+  color:#0f3d2e;
+  margin-bottom:10px;
+}
+
+/* TEAM */
+.team{
+  padding:60px 20px;
+  text-align:center;
+}
+
+.team h2{
+  color:#0f3d2e;
+  margin-bottom:30px;
+}
+
+.members{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  flex-wrap:wrap;
+}
+.member:hover{
+  transform:translateY(-5px);
+}
+.member{
+  background:#fff;
+  width:260px;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.member img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+}
+
+.member h4{
+  margin-top:10px;
+}
+
+.member p{
+  font-size:14px;
+  padding-bottom:15px;
+  color:#666;
+}
+
+ /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .about{
+    flex-direction:column;
+  }
+  .about img{
+    width:100%;
+  }
+  .mission-box{
+    flex-direction:column;
+  }
+}
+/* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+  <header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="Health Topics.html">Health Topics</a></li>
+        <li><a href="Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="Calculators.html">Calculators</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>About Us</h1>
+  <p>Empowering people to live healthier and happier lives</p>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <img src="../image/Who We .jpg" alt="Who We Are" >
+  <div class="about-text">
+    <h2>Who We Are</h2>
+    <p>
+      Health Awareness is a wellness-focused platform dedicated to helping individuals
+      make informed decisions about their health and lifestyle.
+    </p>
+    <p>
+      We believe that small, consistent changes in daily habits can lead to a healthier,
+      more balanced life. Our content is designed to be simple, practical, and easy to follow.
+    </p>
+    <p>
+      From nutrition guidance to fitness tips and mental well-being, we aim to support
+      your journey towards a healthier future.
+    </p>
+  </div>
+</section>
+
+<!-- MISSION / VISION -->
+<section class="mission">
+  <div class="mission-box">
+    <div class="box">
+      <h3>Our Mission</h3>
+      <p>
+        To spread health awareness by providing reliable, easy-to-understand information
+        that helps people adopt healthier lifestyles.
+      </p>
+    </div>
+    <div class="box">
+      <h3>Our Vision</h3>
+      <p>
+        To create a world where everyone has access to the knowledge and tools needed
+        to live a fit, active, and fulfilling life.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team">
+  <h2>Meet Our Experts</h2>
+  <div class="members">
+    <a href="../porthpolio/Priyanka.html"><div class="member">
+      <img src="../img/Priyanka.png">
+      <h4>PRIYANKA BHADORIYA</h4>      <p>Web Designer</p>
+    </div></a>
+    <a href="../porthpolio/samreen.html">
+    <div class="member">
+    <img src="../image/sam.jpg" alt="Profile Photo">
+      <h4>SAMREEN</h4>
+      <p>Web Designer</p>
+    </div></a>
+    <a href="../porthpolio/imrana.html">
+    <div class="member">
+      <img src="../image/imrana.jpg.jpeg" alt="Profile Photo">
+      <h4>IMRANA</h4>
+      <p>Web Designer</p>
+    </div></a>
+    
+    <a href="../porthpolio/Aashka.html"><div class="member">
+      <img src="../image/ashka.jpg.jpeg" alt="Profile Photo">
+      <h4>Aashka</h4>
+      <p>Web Designer</p>
+    </div></a>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+                                                                                                                                                                                                                                                                                                                                                                        
+                                                                                                       </body>
+</html>

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mountain Pose (Tadasana)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            font-family: Arial, sans-serif;
+            background:#f3fbff;
+            color:#333;
+        }
+ /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+ .hero p{
+            color: white;
+        }
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/mountain pose.png") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+        h1{
+            text-align:center;
+            color:#1e88a8;
+            margin-bottom:20px;
+        }
+
+        h2{
+            color:#0b3d2e;
+            margin-top:25px;
+        }
+
+        p{
+            line-height:1.7;
+            margin-top:10px;
+        }
+
+        ul{
+            margin-top:10px;
+            padding-left:20px;
+        }
+
+        ul li{
+            margin-bottom:8px;
+        }
+
+        .info-box{
+            background:#e8f6fb;
+            border-left:5px solid #1e88a8;
+            padding:15px;
+            margin-top:15px;
+            border-radius:6px;
+        }
+        section{
+            background:white;
+            margin:20px;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+         .hero h1{
+            color: white;
+        }
+        /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<div class="container">
+
+    
+    <!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+      <h1>Mountain Pose (Tadasana)</h1>
+        
+    </div>
+</div>
+
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Mountain Pose, also known as Tadasana, is a basic standing yoga posture
+        that forms the foundation for many other yoga poses. It improves posture,
+        balance, and body alignment while promoting calmness and mental focus.
+        Though it looks simple, practicing Tadasana correctly activates the entire
+        body and builds awareness and stability.
+    </p>
+</section>
+<section>
+    <h2>Health Benefits of Mountain Pose</h2>
+    <ul>
+        <li>Improves posture and body alignment</li>
+        <li>Enhances balance and stability</li>
+        <li>Strengthens legs, thighs, and core muscles</li>
+        <li>Improves concentration and mental focus</li>
+        <li>Promotes calmness and reduces stress</li>
+        <li>Boosts confidence and body awareness</li>
+    </ul>
+</section>
+<section>
+    <h2>Best Time to Practice Mountain Pose</h2>
+
+    <div class="info-box">
+        <p><strong>Morning:</strong><br>
+        Morning is the best time to practice Mountain Pose.
+        Practicing on an empty stomach improves posture, balance,
+        and prepares the body and mind for the day.</p>
+    </div>
+
+    <div class="info-box">
+        <p><strong>Afternoon:</strong><br>
+        Afternoon practice is not recommended immediately after meals.
+        If needed, practice only after 4–5 hours of eating.</p>
+    </div>
+
+    <div class="info-box">
+        <p><strong>Evening:</strong><br>
+        Evening practice helps release body stiffness
+        and improves focus after a long day.</p>
+    </div>
+
+    <div class="info-box">
+        <p><strong>Night:</strong><br>
+        Practicing Mountain Pose at night is not ideal
+        as it increases alertness and may affect sleep.</p>
+    </div>
+</section>
+<section>
+    <h2>Eating Time & Precautions</h2>
+    <ul>
+        <li>Best practiced on an empty stomach</li>
+        <li>Avoid practicing immediately after meals</li>
+        <li>Wait at least 3–4 hours after heavy food</li>
+        <li>Practice barefoot on a flat surface</li>
+    </ul>
+</section>
+<section>
+    <h2>Mountain Pose for Different Body Types</h2>
+
+    <p>
+        <strong>For Overweight (Fatty) People:</strong><br>
+        Mountain Pose is highly beneficial for overweight people
+        as it improves posture, balance, and strengthens leg muscles.
+        It helps reduce body stress and improves overall stability.
+    </p>
+
+    <p>
+        <strong>For Slim (Thin) People:</strong><br>
+        Slim people can practice Mountain Pose to build strength,
+        improve posture, and enhance body awareness and confidence.
+    </p>
+</section>
+<section>
+    <h2>When Mountain Pose May Be Harmful</h2>
+    <ul>
+        <li>Avoid if you have severe knee or ankle pain</li>
+        <li>People with vertigo should practice carefully</li>
+        <li>Stop if dizziness or discomfort occurs</li>
+    </ul>
+</section>
+<section>
+    <h2>Conclusion</h2>
+    <p>
+        Mountain Pose is a simple yet powerful yoga posture
+        that improves posture, balance, and mental focus.
+        When practiced at the right time and with proper technique,
+        it benefits both overweight and slim individuals and supports
+        physical and mental well-being.
+    </p>
+</section>
+
+    
+</div>
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+
+</body>
+</html>

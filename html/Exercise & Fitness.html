@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Exercise & Fitness | Health Awareness</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#f4f6f5;
+  color:#333;
+}
+
+ /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+/* HERO */
+.hero{
+  background:
+  linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+  url("../img/exercise.jpg");
+  background-size:cover;
+  background-position:center;
+  padding:90px 20px;
+  color:#fff;
+}
+
+.hero h1{
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  font-size:18px;
+}
+
+/* FITNESS SECTION */
+.fitness{
+  max-width:1100px;
+  margin:60px auto;
+  padding:0 20px;
+}
+
+.fitness h2{
+  text-align:center;
+  color:#0b3d2e;
+  margin-bottom:40px;
+}
+
+.fitness-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+} 
+div a{                                                                             text-decoration:none;
+   color:black;
+   font-size:15px;                                                                               }
+.fitness-card{
+  background:#fff;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  transition:transform 0.3s;
+}
+
+.fitness-card:hover{
+  transform:translateY(-6px);
+}
+
+.fitness-card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+.fitness-content{
+  padding:18px;
+}
+
+.fitness-content h3{
+  color:#0b3d2e;
+  margin-bottom:8px;
+}
+
+.fitness-content p{
+  font-size:14px;
+  line-height:1.6;
+}
+
+/* BENEFITS */
+.benefits{
+  background:#e9f3ef;
+  padding:50px 20px;
+}
+
+.benefits-box{
+  max-width:1000px;
+  margin:auto;
+}
+
+.benefits-box h2{
+  text-align:center;
+  color:#0b3d2e;
+  margin-bottom:20px;
+}
+
+.benefits-box ul{
+  list-style:none;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:15px;
+}
+
+.benefits-box li{
+  background:#fff;
+  padding:15px;
+  border-left:5px solid #0b3d2e;
+  box-shadow:0 2px 6px rgba(0,0,0,0.08);
+}
+
+ /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+/* RESPONSIVE */
+@media(max-width:768px){
+  header{
+    flex-direction:column;
+    gap:10px;
+  }
+}
+/* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+  <header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="Health Topics.html">Health Topics</a></li>
+        <li><a href="Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="Calculators.html">Calculators</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Exercise & Fitness</h1>
+  <p>Stay active, build strength, and improve your overall health</p>
+</section>
+
+<!-- FITNESS TYPES -->
+<section class="fitness">
+  <h2>Popular Fitness Activities</h2>
+
+ <div class="fitness-grid">
+
+ <a href="../exercise fitness/Morning Yoga.html">
+    <div class="fitness-card">
+      <img src="../image/MorningYoga.png">
+      <div class="fitness-content">
+        <h3>Morning Yoga</h3>
+        <p>
+          Yoga improves flexibility, balance, breathing, and mental peace.
+        </p>
+      </div>
+    </div></a>
+
+     <a href="../exercise fitness/Cardio Exercise.html">
+      <div class="fitness-card">
+      <img src="../image/Cardio Exercise.jpg">
+      <div class="fitness-content">
+        <h3>Cardio Exercise</h3>
+        <p>
+          Activities like running, cycling, and walking strengthen the heart.
+        </p>
+      </div>
+    </div></a>
+     <a href="../exercise fitness/Strength Training.html">
+    <div class="fitness-card">
+      <img src="../image/strength Training.jpg">
+      <div class="fitness-content">
+        <h3>Strength Training</h3>
+        <p>
+          Builds muscles, improves posture, and boosts metabolism.
+        </p>
+      </div>
+    </div></a>
+    <a href="../exercise fitness/Stretching.html">
+      <div class="fitness-card">
+    
+      <img src="../image/Stretching.jpg">
+      <div class="fitness-content">
+        <h3>Stretching</h3>
+        <p>
+          Reduces muscle stiffness and prevents injuries during workouts.
+        </p>
+      </div>
+    </div></a>
+     <a href="../exercise fitness/HIIT Workout.html">
+    <div class="fitness-card">
+  <img src="../image/hiit workout.jpg" alt="HIIT Workout">
+  <div class="fitness-content">
+  <h3>HIIT Workout</h3>
+  <p>High-intensity interval training that burns calories fast and boosts endurance.</p>
+</div>
+ </div></a>
+ <a href="../exercise fitness/Pilates Exercise.html">
+<div class="fitness-card">
+  <img src="../image/pilates.jpg" alt="Pilates">
+  <div class="fitness-content">
+  <h3>Pilates</h3>
+  <p>Improves core strength, posture, and flexibility through controlled movements.</p>
+</div>
+ </div></a>
+
+
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits">
+  <div class="benefits-box">
+    <h2>Benefits of Regular Exercise</h2>
+    <ul>
+      <li>Improves heart and lung health</li>
+      <li>Boosts energy and stamina</li>
+      <li>Helps control weight</li>
+      <li>Strengthens muscles and bones</li>
+      <li>Reduces stress and anxiety</li>
+      <li>Improves sleep quality</li>
+    </ul>
+  </div>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+</body>
+</html>

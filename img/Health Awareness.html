@@ -1,0 +1,484 @@
+
+<!-- saved from url=(0113)file:///C:/Users/Priyanka%20Bhadoriya/Desktop/Health%20Awareness%20...website%20(priyanak)/html/calculators2.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"></head><body>```html
+
+
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Health Awareness</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f4f6f7;
+}
+
+/* NAVBAR */
+
+nav{
+background:#0c4b3a;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+color:white;
+font-size:26px;
+font-weight:bold;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:25px;
+margin:0;
+padding:0;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-size:16px;
+padding-bottom:5px;
+}
+
+nav ul li a:hover{
+border-bottom:3px solid #6fff9c;
+}
+
+/* HERO */
+
+.hero{
+height:300px;
+background:url("https://images.unsplash.com/photo-1599058917212-d750089bc07e") center/cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:40px;
+margin:0;
+}
+
+.hero p{
+font-size:18px;
+}
+
+/* CONTENT */
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:12px;
+margin-bottom:25px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+h2{
+color:#0c4b3a;
+}
+
+/* FORM */
+
+input,select,button{
+width:100%;
+padding:10px;
+margin-top:10px;
+border-radius:6px;
+border:1px solid #ccc;
+font-size:15px;
+}
+
+button{
+background:#0c4b3a;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background:#087257;
+}
+
+.result{
+margin-top:10px;
+font-weight:bold;
+}
+
+#routine{
+line-height:1.7;
+}
+/* FOOTER */
+footer{
+    background:#0b3d2e;
+    color:#fff;
+    text-align:center;
+    padding:15px;
+    font-size:14px;
+}
+/* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+
+</style>
+
+
+
+
+<nav>
+
+<div class="logo">🌿 HEALTH AWARENESS</div>
+
+<ul>
+ <li><a href="file:///C:/Users/Priyanka%20Bhadoriya/Desktop/Health%20Awareness%20...website%20(priyanak)/index.html">Home</a></li>
+        <li><a href="file:///C:/Users/Priyanka%20Bhadoriya/Desktop/Health%20Awareness%20...website%20(priyanak)/html/about.html">About</a></li>
+        <li><a href="file:///C:/Users/Priyanka%20Bhadoriya/Desktop/Health%20Awareness%20...website%20(priyanak)/html/Health%20Topics.html">Health Topics</a></li>
+        <li><a href="file:///C:/Users/Priyanka%20Bhadoriya/Desktop/Health%20Awareness%20...website%20(priyanak)/html/Healthy%20Diet.html">Healthy Diet</a></li>
+        <li><a href="file:///C:/Users/Priyanka%20Bhadoriya/Desktop/Health%20Awareness%20...website%20(priyanak)/html/Exercise%20&amp;%20Fitness.html">Exercise &amp; Fitness</a></li>
+        <li><a href="file:///C:/Users/Priyanka%20Bhadoriya/Desktop/Health%20Awareness%20...website%20(priyanak)/html/Calculators.html">Calculators</a></li>
+        <li><a href="file:///C:/Users/Priyanka%20Bhadoriya/Desktop/Health%20Awareness%20...website%20(priyanak)/html/Contact.html">Contact</a></li>
+      
+</ul>
+
+</nav>
+
+<div class="hero">
+
+<h1>Personal Health Planner</h1>
+<p>Check BMI, Calories and Get a Personalized Routine</p>
+
+</div>
+
+<div class="container">
+
+<!-- BMI -->
+
+<div class="card">
+
+<h2>BMI Calculator</h2>
+
+<label>Height (cm)</label>
+<input type="number" id="height">
+
+<label>Weight (kg)</label>
+<input type="number" id="weight">
+
+<button onclick="calculateBMI()">Calculate BMI</button>
+
+<div class="result" id="bmiResult"></div>
+
+</div>
+
+<!-- CALORIES -->
+
+<div class="card">
+
+<h2>Calories Calculator</h2>
+
+<label>Age</label>
+<input type="number" id="age">
+
+<label>Gender</label>
+<select id="gender">
+<option value="male">Male</option>
+<option value="female">Female</option>
+</select>
+
+<label>Activity Level</label>
+<select id="activity">
+<option value="1.2">Low</option>
+<option value="1.55">Moderate</option>
+<option value="1.9">High</option>
+</select>
+
+<button onclick="calculateCalories()">Calculate Calories</button>
+
+<div class="result" id="caloriesResult"></div>
+
+</div>
+
+<!-- HEALTH CONDITIONS -->
+
+<div class="card">
+
+<h2>Health Conditions</h2>
+
+<label>High Blood Pressure</label>
+<select id="bp">
+<option value="no">No</option>
+<option value="yes">Yes</option>
+</select>
+
+<label>Diabetes / Sugar</label>
+<select id="sugar">
+<option value="no">No</option>
+<option value="yes">Yes</option>
+</select>
+
+</div>
+
+<!-- ROUTINE -->
+
+<div class="card">
+
+<h2>Your Personalized Daily Routine</h2>
+
+<button onclick="generateRoutine()">Generate Routine</button>
+
+<div id="routine"></div>
+
+</div>
+
+</div>
+<!-- FOOTER AT VERY END -->
+<footer>
+    © ❤️ 2026 Health Awareness | Information only, not medical advice
+</footer>
+
+
+<script>
+
+let bmiType=""
+let calories=0
+
+function calculateBMI(){
+
+let h=document.getElementById("height").value/100
+let w=document.getElementById("weight").value
+
+let bmi=w/(h*h)
+
+let status=""
+
+if(bmi<18.5){
+status="Underweight"
+bmiType="under"
+}
+else if(bmi<25){
+status="Normal"
+bmiType="normal"
+}
+else{
+status="Overweight"
+bmiType="over"
+}
+
+document.getElementById("bmiResult").innerHTML=
+"Your BMI: "+bmi.toFixed(1)+" ("+status+")"
+
+}
+
+function calculateCalories(){
+
+let age=document.getElementById("age").value
+let weight=document.getElementById("weight").value
+let height=document.getElementById("height").value
+let gender=document.getElementById("gender").value
+let activity=document.getElementById("activity").value
+
+let bmr
+
+if(gender=="male"){
+bmr=10*weight + 6.25*height - 5*age + 5
+}
+else{
+bmr=10*weight + 6.25*height - 5*age - 161
+}
+
+calories=Math.round(bmr*activity)
+
+document.getElementById("caloriesResult").innerHTML=
+"Daily Calories Need: "+calories+" kcal"
+
+}
+
+function generateRoutine(){
+
+let bp=document.getElementById("bp").value
+let sugar=document.getElementById("sugar").value
+
+let r=""
+
+r+=`
+<h3>🌅 Morning</h3>
+<ul>
+<li>Wake up around 6 AM</li>
+<li>Drink warm water</li>
+<li>30 minutes yoga or walking</li>
+<li>Healthy breakfast</li>
+</ul>
+
+<h3>🏃 Exercise</h3>
+<ul>
+<li>20 minutes cardio</li>
+<li>Strength workout</li>
+<li>Stretching</li>
+</ul>
+
+<h3>🍽 Afternoon</h3>
+<ul>
+<li>Balanced lunch with vegetables and protein</li>
+<li>Drink water</li>
+<li>Short walk</li>
+</ul>
+
+<h3>☕ Evening</h3>
+<ul>
+<li>Fruit or nuts snack</li>
+<li>Light exercise or cycling</li>
+</ul>
+
+<h3>🌙 Night</h3>
+<ul>
+<li>Light dinner</li>
+<li>Avoid junk food</li>
+<li>Sleep 7–8 hours</li>
+</ul>
+`
+
+if(calories>0){
+
+r+=`
+<h3>🔥 Calories Based Diet</h3>
+<p>Your body needs around <b>${calories} kcal</b> daily.</p>
+<ul>
+<li>Protein foods like eggs, paneer, dal</li>
+<li>Whole grains and oats</li>
+<li>Fruits and vegetables</li>
+</ul>
+`
+}
+
+if(bp=="yes"){
+
+r+=`
+<h3>🩺 Blood Pressure Care</h3>
+<ul>
+<li>Reduce salt intake</li>
+<li>Daily walking</li>
+<li>Avoid fried food</li>
+<li>Meditation</li>
+</ul>
+`
+}
+
+if(sugar=="yes"){
+
+r+=`
+<h3>🍬 Diabetes Care</h3>
+<ul>
+<li>Avoid sweets</li>
+<li>Eat whole grains</li>
+<li>Exercise daily</li>
+<li>Monitor sugar levels</li>
+</ul>
+`
+}
+
+document.getElementById("routine").innerHTML=r
+
+}
+
+</script>
+
+
+
+```
+</body></html>

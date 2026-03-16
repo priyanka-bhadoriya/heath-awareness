@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Healthy Diet | Health Awareness</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#f4f6f5;
+  color:#333;
+}
+
+ /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+/* HERO */
+.hero{
+  background:
+  linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+  url("../img/health diet.jpg");
+  background-size:cover;
+  background-position:center;
+  padding:90px 20px;
+  color:#fff;
+}
+
+.hero h1{
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.hero p{
+  font-size:18px;
+}
+
+/* DIET SECTION */
+.diet{
+  max-width:1100px;
+  margin:60px auto;
+  padding:0 20px;
+}
+
+.diet h2{
+  text-align:center;
+  color:#0b3d2e;
+  margin-bottom:40px;
+}
+
+.diet-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+
+.diet-card{
+  background:#fff;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  transition:transform 0.3s;
+}
+div a{                                                                             text-decoration:none;
+   color:black;
+   font-size:15px;                                                                               }
+.diet-card:hover{
+  transform:translateY(-5px);
+}
+
+.diet-card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+.diet-content{
+  padding:18px;
+}
+
+.diet-content h3{
+  color:#0b3d2e;
+  margin-bottom:8px;
+}
+
+.diet-content p{
+  font-size:14px;
+  line-height:1.6;
+}
+
+/* BENEFITS */
+.benefits{
+  background:#e9f3ef;
+  padding:50px 20px;
+}
+
+.benefit-box{
+  max-width:1000px;
+  margin:auto;
+}
+
+.benefit-box h2{
+  text-align:center;
+  color:#0b3d2e;
+  margin-bottom:20px;
+}
+
+.benefit-box ul{
+  list-style:none;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:15px;
+}
+
+.benefit-box li{
+  background:#fff;
+  padding:15px;
+  border-left:5px solid #0b3d2e;
+  box-shadow:0 2px 6px rgba(0,0,0,0.08);
+}
+
+ /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+/* RESPONSIVE */
+@media(max-width:768px){
+  header{
+    flex-direction:column;
+    gap:10px;
+  }
+}
+/* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+  <header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="Health Topics.html">Health Topics</a></li>
+        <li><a href="Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="Calculators.html">Calculators</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Healthy Diet</h1>
+  <p>Eat smart, stay fit, and live a healthy life</p>
+</section>
+
+<!-- DIET CARDS -->
+<section class="diet">
+  <h2>Essential Diet Categories</h2>
+
+ <div class="diet-grid">
+
+    <a href="../health Diet/Fruits & Vegetables.html"><div class="diet-card">
+      <img src="../image/fruits & Vegetables.jpg">
+      <div class="diet-content">
+        <h3>Fruits & Vegetables</h3>
+        <p>
+          Rich in vitamins, minerals, and antioxidants that boost immunity
+          and improve overall health.
+        </p>
+      </div>
+    </div></a>
+
+    <a href="../health Diet/Whole Grains.html"> <div class="diet-card">
+      <img src="../image/Whole Grains.jpg">
+      <div class="diet-content">
+        <h3>Whole Grains</h3>
+        <p>
+          Provide energy, fiber, and help maintain a healthy digestive system.
+        </p>
+      </div>
+    </div></a>
+
+    <a href="../health Diet/Protein Foods.html"> <div class="diet-card">
+      <img src="../image/Protein Foods.jpg">
+      <div class="diet-content">
+        <h3>Protein Foods</h3>
+        <p>
+          Essential for muscle growth, repair, and maintaining body strength.
+        </p>
+      </div> 
+    </div></a>
+
+    <a href="../health Diet/Healthy Fats.html"> <div class="diet-card">
+      <img src="../image/Healthy Fats 3.jpg">
+      <div class="diet-content">
+        <h3>Healthy Fats</h3>
+        <p>
+          Support heart health and help absorb important vitamins in the body.
+        </p>
+      </div>
+
+
+    </div></a>
+<a href="../health Diet/Nuts & Seeds.html">
+<div class="diet-card">
+  <img src="../image/Nuts & Seeds.jpg" alt="Nuts and Seeds">
+  <div class="diet-content">
+  <h3>Nuts & Seeds</h3>
+  <p>Rich in healthy fats, fiber, and minerals that boost energy and heart health.</p>
+</div>
+ </div></a>
+<a href="../health Diet/Balanced Diet.html">
+<div class="diet-card">
+  <img src="../image/balanced diet.jpg" alt="Balanced Diet">
+   <div class="diet-content">
+  <h3>Balanced Diet</h3>
+  <p>A balanced diet provides essential nutrients to maintain health, immunity, and fitness.</p>
+</div>
+</div></a>
+
+
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits">
+  <div class="benefit-box">
+    <h2>Benefits of a Healthy Diet</h2>
+    <ul>
+      <li>Improves immunity and energy levels</li>
+      <li>Maintains healthy weight</li>
+      <li>Boosts mental and physical performance</li>
+      <li>Reduces risk of chronic diseases</li>
+      <li>Improves digestion and metabolism</li>
+      <li>Enhances overall quality of life</li>
+    </ul>
+  </div>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+</body>
+</html>

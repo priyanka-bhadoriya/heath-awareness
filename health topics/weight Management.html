@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weight Management</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f3f6fb;
+            color: #333;
+            line-height: 1.7;
+        }
+ /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+} .hero p{
+            color: white;
+        }
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/Weight-Mgmt-1.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        section { 
+            background: #ffffff;
+            margin: 25px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color:#0b3d2e;
+            margin-bottom: 10px;                                
+            text-align: center; }
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        ul {
+            margin-left: 25px;
+        }
+
+        /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+    /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+      <h1>Weight Management</h1>
+    <p>Healthy Ways to Manage Weight Through Proper Diet, Exercise, and Lifestyle Balance</p>
+    </div>
+</div>
+
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Weight management is the process of maintaining a healthy body weight
+        through balanced eating habits, regular physical activity, and a healthy lifestyle.
+        It is not only about losing weight but also about staying fit, energetic, and healthy.
+    </p>
+    <p>
+        In today’s modern lifestyle, unhealthy food habits, lack of exercise,
+        stress, and poor sleep patterns can lead to weight-related problems.
+        Healthy weight management focuses on long-term and sustainable practices.
+    </p>
+    <img src="../image/Weight Management.jpg" alt="Weight Management" height="250px">
+</section>
+
+<section>
+    <h2>What is Healthy Weight Management?</h2>
+    <p>
+        Healthy weight management means achieving and maintaining an ideal body weight
+        by balancing calorie intake with calorie expenditure.
+        It emphasizes nutritious food, physical activity, mental well-being,
+        and healthy daily routines.
+    </p>
+    <p>
+        Crash diets and extreme workouts may cause temporary results but can harm the body.
+        A balanced approach ensures overall health and well-being.
+    </p>
+    <img src="../image/What is Healthy Weight Management.jpg" alt="Healthy Diet and Exercise" height="250px">
+</section>
+
+<section>
+    <h2>Types of Weight Management</h2>
+    <ul>
+        <li><strong>Weight Loss:</strong> Reducing excess body fat through healthy eating and regular exercise.</li>
+        <li><strong>Weight Maintenance:</strong> Maintaining a stable and healthy body weight.</li>
+        <li><strong>Healthy Weight Gain:</strong> Gaining weight safely through nutritious foods and strength training.</li>
+        <li><strong>Lifestyle Balance:</strong> Managing weight through proper sleep, stress control, and active living.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Role of Diet in Weight Management</h2>
+    <p>
+        A healthy diet plays a crucial role in managing weight.
+        Consuming balanced meals helps the body get essential nutrients
+        while preventing excessive fat storage.
+    </p>
+    <ul>
+        <li>Eat fruits, vegetables, whole grains, and lean proteins</li>
+        <li>Avoid junk food, fast food, and sugary drinks</li>
+        <li>Control portion sizes and eat at regular intervals</li>
+        <li>Drink enough water throughout the day</li>
+    </ul>
+    <img src="../image/Role of Diet in Weight Management.jpg" alt="Healthy Diet" height="250px">
+</section>
+
+<section>
+    <h2>Role of Exercise and Physical Activity</h2>
+    <p>
+        Exercise helps burn calories, build muscles, and improve metabolism.
+        Regular physical activity also boosts energy levels and mental health.
+    </p>
+    <ul>
+        <li>Walking, jogging, and cycling</li>
+        <li>Yoga and stretching exercises</li>
+        <li>Strength training and sports activities</li>
+        <li>Daily movement and active lifestyle</li>
+    </ul>
+    <img src="../image/Role of Exercise and Physical Activity.jpg" alt="Physical Exercise" height="250px">
+</section>
+
+<section>
+    <h2>Lifestyle Balance</h2>
+    <p>
+        Lifestyle balance is an important part of weight management.
+        Proper sleep, stress management, and positive habits
+        help regulate body weight naturally.
+    </p>
+    <ul>
+        <li>Get 7–9 hours of quality sleep</li>
+        <li>Manage stress through meditation and relaxation</li>
+        <li>Avoid smoking and excessive alcohol consumption</li>
+        <li>Maintain a positive and disciplined routine</li>
+    </ul>
+    <img src="../image/Lifestyle Balance.jpg" alt="Healthy Lifestyle" height="250px">
+</section>
+
+<section>
+    <h2>Benefits of Healthy Weight Management</h2>
+    <ul>
+        <li>Improves physical fitness and stamina</li>
+        <li>Reduces the risk of chronic diseases</li>
+        <li>Boosts confidence and self-esteem</li>
+        <li>Enhances energy levels and productivity</li>
+        <li>Supports mental and emotional well-being</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Conclusion</h2>
+    <p>
+        Healthy weight management is a lifelong journey that requires consistency,
+        patience, and balance. By following proper diet, regular exercise,
+        and maintaining a healthy lifestyle, individuals can achieve and
+        maintain a healthy body weight and enjoy a better quality of life.
+    </p>
+</section>
+
+<!-- FOOTER -->
+  <!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>body>
+</html>

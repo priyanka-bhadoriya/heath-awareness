@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Healthy Fats</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f9f7f3;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+ .hero p{
+            color: white;
+        }
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/Healthy Fats.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        section {
+            background: #ffffff;
+            margin: 25px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color:#0b3d2e;
+            margin-bottom: 10px;                                
+            text-align: center;
+        }
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        ul {
+            margin-left: 25px;
+        }
+
+        /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+    /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>         
+ 
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+         <h1>Healthy Fats</h1>
+        <p>
+          Support heart health and help absorb important vitamins in the body.
+        </p>
+    </div>
+</div>
+
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Healthy fats are an essential part of a balanced diet.
+        They provide energy, support heart health, and help the body absorb
+        important vitamins such as A, D, E, and K.
+    </p>
+    <p>
+        Contrary to common belief, not all fats are harmful.
+        Consuming the right types of fats in proper amounts
+        is important for overall health and well-being.
+    </p>
+    <img src="../image/Healthy Fats1.jpg" alt="Healthy Fats" height="250px">
+</section>
+
+<section>
+    <h2>What Are Healthy Fats?</h2>
+    <p>
+        Healthy fats are unsaturated fats that improve cholesterol levels
+        and reduce the risk of heart disease.
+        These fats help maintain healthy cells and support brain function.
+    </p>
+    <p>
+        They are mainly found in plant-based oils, nuts, seeds, and fatty fish.
+    </p>
+    <img src="../image/What Are Healthy Fats3.jpg" alt="Healthy Fat Sources" height="250px">
+</section>
+
+<section>
+    <h2>Types of Healthy Fats</h2>
+    <ul>
+        <li><strong>Monounsaturated Fats:</strong> Olive oil, avocado, nuts</li>
+        <li><strong>Polyunsaturated Fats:</strong> Sunflower oil, soybean oil</li>
+        <li><strong>Omega-3 Fatty Acids:</strong> Fish, flaxseeds, walnuts</li>
+        <li><strong>Omega-6 Fatty Acids:</strong> Seeds and vegetable oils</li>
+    </ul>
+    <img src="../image/Types of Healthy Fats.jpg" alt="Types of Fats" height="250px">
+</section>
+
+<section>
+    <h2>Benefits of Healthy Fats</h2>
+    <ul>
+        <li>Supports heart and cardiovascular health</li>
+        <li>Helps absorb fat-soluble vitamins (A, D, E, K)</li>
+        <li>Improves brain function and memory</li>
+        <li>Provides long-lasting energy</li>
+        <li>Supports healthy skin and hair</li>
+        <li>Reduces inflammation in the body</li>
+    </ul>
+    <img src="../image/Benefits of Healthy Fats.jpg" alt="Healthy Lifestyle" height="250px">
+</section>
+
+<section>
+    <h2>Healthy Fat Sources in Daily Diet</h2>
+    <p>
+        Including healthy fats in daily meals is easy and beneficial.
+        Balance and moderation are the keys to a healthy diet.
+    </p>
+    <ul>
+        <li>Use olive or mustard oil for cooking</li>
+        <li>Add nuts and seeds to meals and snacks</li>
+        <li>Include fatty fish like salmon or tuna</li>
+        <li>Eat avocados and natural nut butters</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Conclusion</h2>
+    <p>
+        Healthy fats play a vital role in maintaining a strong heart
+        and a healthy body. They support vitamin absorption,
+        brain function, and overall well-being.
+        Choosing the right fats in the right amounts
+        helps maintain a balanced and nutritious diet.
+    </p>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+</body>
+</html>

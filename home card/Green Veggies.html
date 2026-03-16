@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Vegetables - Nature’s Power</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0fff0;
+            color: #333;
+            line-height: 1.6;
+        }
+
+      /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/green veg.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.3em;
+        }
+
+        .content {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            margin-bottom: 50px;
+        }
+
+        .section h2 {
+            color:#0b3d2e;
+            font-size: 2em;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .section p {
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+
+        .veggies-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .veggie-card {
+            background-color:white;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .veggie-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .veggie-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .veggie-card h3 {color:#0b3d2e;
+            text-align: center;
+            margin: 15px 0 10px 0;
+            font-size: 1.3em;
+        }
+
+        .veggie-card p {
+            padding: 0 15px 15px 15px;
+            text-align: center;
+            font-size: 1em;
+        }
+        div a{                                                                             text-decoration:none;
+               color:black;
+               font-size:15px;                                                                               }
+       /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+
+        ul {
+            margin-left: 20px;
+        }
+        /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+</head>
+<body>
+    <header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+    <!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+         <h1>Green Vegetables</h1>
+        <p>Leafy greens boost immunity and energy levels</p>
+    </div>
+</div>
+    
+
+    <div class="content">
+
+        <!-- Introduction Section -->
+        <div class="section">
+            <h2>Introduction</h2>
+            <p>Green vegetables, also known as leafy greens, are among the healthiest foods you can eat. They are packed with essential vitamins, minerals, and antioxidants that are crucial for maintaining overall health. Regular consumption of green vegetables can boost immunity, improve digestion, enhance energy levels, and even promote healthy skin and hair.</p>
+            <p>Leafy greens are low in calories but high in nutrients, making them perfect for a balanced diet. They come in many varieties, each with unique flavors and nutritional benefits. From spinach and kale to broccoli and lettuce, these vegetables are versatile and can be included in salads, soups, smoothies, and many cooked dishes.</p>
+        </div>
+
+        <!-- Health Benefits Section -->
+        <div class="section">
+            <h2>Health Benefits of Green Vegetables</h2>
+            <p>Eating green vegetables regularly provides a wealth of health benefits, such as:</p>
+            <ul>
+                <li><strong>Boosts Immunity:</strong> Rich in Vitamin C, Vitamin K, and antioxidants that protect the body from infections.</li>
+                <li><strong>Improves Digestion:</strong> High fiber content promotes gut health and prevents constipation.</li>
+                <li><strong>Supports Eye Health:</strong> Contain lutein and zeaxanthin that protect the eyes from harmful light.</li>
+                <li><strong>Enhances Energy:</strong> Iron and B vitamins in leafy greens help reduce fatigue.</li>
+                <li><strong>Heart Health:</strong> Helps lower cholesterol and supports healthy blood pressure.</li>
+            </ul>
+        </div>
+
+        <!-- Types of Green Vegetables -->
+        <div class="section">
+            <h2>Types of Green Vegetables</h2>
+            <p>Green vegetables can be categorized into several types, each with its own nutritional profile:</p>
+            <ul>
+                <li><strong>Leafy Greens:</strong> Spinach, kale, lettuce, Swiss chard.</li>
+                <li><strong>Cruciferous Vegetables:</strong> Broccoli, cabbage, Brussels sprouts.</li>
+                <li><strong>Herbs:</strong> Parsley, coriander, basil.</li>
+                <li><strong>Others:</strong> Green beans, peas, zucchini, cucumbers.</li>
+            </ul>
+        </div>
+
+        <!-- Vegetables Gallery -->
+        <div class="section">
+            <h2>Green Vegetables Gallery</h2>
+            <div class="veggies-grid">
+                <div class="veggie-card">
+                      <a href="../vegteble card/Spinach.html">
+                    <img src="../image/spinach.jpg" alt="Spinach">
+                    <h3>Spinach</h3>
+                    <p>Rich in iron and vitamins, perfect for boosting energy.</p>
+                </div></a>
+               <div class="veggie-card">
+                 <a href="../vegteble card/Bottle Gourd.html">
+  <img src="../image/Bottle Gourd.jpg" alt="Bottle Gourd">
+  <h3>Bottle Gourd</h3>
+  <p>Light and healthy vegetable that helps in digestion and keeps the body cool.</p>
+</div></a>
+
+<div class="veggie-card">
+     <a href="../vegteble card/Lady Finger.html">
+  <img src="../image/Lady Finger.jpg" alt="Lady Finger">
+  <h3>Lady Finger</h3>
+  <p>Rich in fiber and vitamins, good for digestion and blood sugar control.</p>
+</div></a>
+
+                <div class="veggie-card">
+                     <a href="../vegteble card/Lettuce.html">
+                    <img src="../image/Lettuce.jpg" alt="Lettuce">
+                    <h3>Lettuce</h3>
+                    <p>Low-calorie leafy green great for salads and wraps.</p>
+                </div></a>
+                <div class="veggie-card">
+                     <a href="../vegteble card/Cucumber.html">
+                    <img src="../image/Cucumber.jpg" alt="Cucumber">
+                    <h3>Cucumber</h3>
+                    <p>Hydrating vegetable, perfect for cooling salads.</p>
+                </div></a>
+                <div class="veggie-card">
+                     <a href="../vegteble card/Green Beans.html">
+                    <img src="../image/Green Beans.jpg" alt="Green Beans">
+                    <h3>Green Beans</h3>
+                    <p>High in fiber, vitamins, and perfect as a side dish.</p>
+                </div></a>
+                <div class="veggie-card">
+                    <a href="../vegteble card/Green Peas.html">
+  <img src="../image/Green Peas.jpg" alt="Green Peas">
+   
+  <h3>Green Peas</h3>
+  <p>Rich in protein and fiber, helps improve digestion and energy levels.</p>
+</div></a>
+
+<div class="veggie-card">
+     <a href="../vegteble card/Capsicum.html">
+  <img src="../image/capsicum.jpg" alt="Capsicum">
+  <h3>Capsicum</h3>
+  <p>Crunchy and colorful vegetable loaded with vitamin C and antioxidants.</p>
+</div></a>
+
+            </div>
+        </div>
+
+        <!-- Fun Facts Section -->
+        <div class="section">
+            <h2>Fun Facts About Green Vegetables</h2>
+            <ul>
+                <li>Spinach was once called the "King of Vegetables" because of its nutritional value.</li>
+                <li>Kale is part of the cabbage family and considered one of the healthiest greens.</li>
+                <li>Broccoli contains more Vitamin C than an orange!</li>
+                <li>Leafy greens can help reduce stress and improve mood.</li>
+                <li>Eating green vegetables can help maintain healthy skin and hair.</li>
+            </ul>
+        </div>
+
+    </div>
+
+   <!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+
+</body>
+</html>

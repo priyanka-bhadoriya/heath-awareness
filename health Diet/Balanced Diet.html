@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Balanced Diet</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f5fff7;
+            color: #333;
+            line-height: 1.7;
+        }
+
+         /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/balanced Diet.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        section {
+            background: #ffffff;
+            margin: 25px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #0b3d2e;
+            margin-bottom: 10px;
+        }
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        ul {
+            margin-left: 25px;
+        }
+
+       /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+    /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>Balanced Diet</h1>
+    <p>Essential Nutrition for Health, Immunity, and Fitness</p>
+    </div>
+</div>
+
+<section>
+    <h2>Introduction</h2>
+    <p>
+        A balanced diet is a diet that provides all the essential nutrients
+        required by the body in the right proportions.
+        It helps maintain good health, strong immunity, and overall fitness.
+    </p>
+    <p>
+        Eating a balanced diet ensures that the body gets enough energy
+        to perform daily activities and supports proper growth and development.
+    </p>
+    <img src="../photos/balanced diet.jpg" alt="Balanced Diet"  height="250px">
+</section>
+
+<section>
+    <h2>What is a Balanced Diet?</h2>
+    <p>
+        A balanced diet includes a variety of foods from different food groups,
+        such as carbohydrates, proteins, fats, vitamins, minerals, and water.
+    </p>
+    <p>
+        Each nutrient plays a specific role in keeping the body healthy,
+        repairing tissues, and protecting against diseases.
+    </p>
+    <img src="../image/balanced diet.jpg" alt="Healthy Food Plate"  height="250px">
+</section>
+
+<section>
+    <h2>Types of Nutrients in a Balanced Diet</h2>
+    <ul>
+        <li><strong>Carbohydrates:</strong> Main source of energy (rice, wheat, fruits)</li>
+        <li><strong>Proteins:</strong> Build and repair body tissues (pulses, eggs, milk)</li>
+        <li><strong>Fats:</strong> Provide energy and support cell growth (nuts, oils)</li>
+        <li><strong>Vitamins:</strong> Protect against diseases and boost immunity</li>
+        <li><strong>Minerals:</strong> Support bones, blood, and muscles (iron, calcium)</li>
+        <li><strong>Fiber:</strong> Improves digestion and gut health</li>
+        <li><strong>Water:</strong> Maintains hydration and body functions</li>
+    </ul>
+    <img src="../img/balanced diet.jpg" alt="Nutrients in Balanced Diet" height="270px">
+</section>
+
+<section>
+    <h2>Benefits of a Balanced Diet</h2>
+    <ul>
+        <li>Improves overall health and fitness</li>
+        <li>Boosts immunity and disease resistance</li>
+        <li>Provides energy for daily activities</li>
+        <li>Maintains healthy body weight</li>
+        <li>Improves digestion and metabolism</li>
+        <li>Supports mental and physical development</li>
+    </ul>
+    <img src="../image/balanced diet.jpg" alt="Healthy Eating"  height="250px">
+</section>
+
+<section>
+    <h2>Importance of a Balanced Diet</h2>
+    <p>
+        A balanced diet is essential for maintaining good health
+        and preventing lifestyle-related diseases such as obesity,
+        diabetes, and heart problems.
+    </p>
+    <p>
+        It supports proper growth in children,
+        improves concentration, and helps adults stay active and energetic.
+    </p>
+</section>
+
+<section>
+    <h2>Conclusion</h2>
+    <p>
+        A balanced diet provides essential nutrients that help maintain
+        health, immunity, and fitness.
+        Eating healthy food in the right proportion every day
+        leads to a strong body, sharp mind, and long life.
+    </p>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+</body>
+</html>

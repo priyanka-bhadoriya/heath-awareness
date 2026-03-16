@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Healthy Lifestyle</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f2f7f5;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+ .hero p{
+            color: white;
+        }
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/healthy lifestyle.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        section {
+            background: white;
+            margin: 25px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color:#0b3d2e;                                
+            text-align: center;
+        }
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+/* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+    /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+         <h1>Healthy Lifestyle</h1>
+    <p>Simple Lifestyle Changes for Better Sleep, Energy, and Quality of Life</p>
+    </div>
+</div>
+
+<section>
+    <h2>Introduction</h2>
+    <p>
+        A healthy lifestyle refers to daily habits and choices that promote
+        physical, mental, and emotional well-being. In today’s modern world,
+        unhealthy routines such as poor diet, lack of sleep, and physical inactivity
+        can negatively affect our health.
+    </p>
+    <p>
+        Making small and simple lifestyle changes can greatly improve sleep quality,
+        boost energy levels, and enhance overall quality of life.
+        A healthy lifestyle helps the body function properly and keeps the mind active
+        and stress-free.
+    </p>
+    <img src="../image/Healthy Lifestyle.jpg" alt="Healthy Lifestyle" height="250px">
+</section>
+
+<section>
+    <h2>What is a Healthy Lifestyle?</h2>
+    <p>
+        A healthy lifestyle includes balanced nutrition, regular physical activity,
+        proper sleep, stress management, and positive social habits.
+        It does not require extreme changes but focuses on consistency and balance.
+    </p>
+    <p>
+        Simple daily routines such as drinking enough water, eating fresh foods,
+        and maintaining a regular sleep schedule can lead to long-term health benefits.
+    </p>
+    <img src="../image/Healthy Lifestyle.avif" alt="Healthy Habits" height="250px">
+</section>
+
+<section>
+    <h2>Types of Healthy Lifestyle Habits</h2>
+    <ul>
+        <li><strong>Healthy Eating:</strong> Consuming fruits, vegetables, whole grains, and balanced meals.</li>
+        <li><strong>Regular Exercise:</strong> Activities like walking, jogging, yoga, or sports.</li>
+        <li><strong>Quality Sleep:</strong> Getting 7–9 hours of proper sleep daily.</li>
+        <li><strong>Stress Management:</strong> Practicing relaxation, meditation, or deep breathing.</li>
+        <li><strong>Hydration:</strong> Drinking sufficient water to keep the body energized.</li>
+        <li><strong>Positive Thinking:</strong> Maintaining a positive attitude towards life.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Benefits of a Healthy Lifestyle</h2>
+    <ul>
+        <li>Improves sleep quality and mental alertness</li>
+        <li>Boosts energy levels and stamina</li>
+        <li>Strengthens immunity and physical fitness</li>
+        <li>Reduces stress, anxiety, and depression</li>
+        <li>Enhances focus, productivity, and mood</li>
+        <li>Improves overall quality of life</li>
+    </ul>
+    <img src="../image/Healthy Lifestyle.png" alt="Healthy Living Benefits" height="250px">
+</section>
+
+<section>
+    <h2>Simple Lifestyle Changes</h2>
+    <p>
+        Small changes can make a big difference in daily life.
+        Waking up early, limiting screen time before bed, eating home-cooked meals,
+        and engaging in daily physical activity can significantly improve health.
+    </p>
+    <p>
+        Avoiding junk food, smoking, and excessive screen usage also contributes
+        to better sleep patterns and higher energy levels.
+    </p>
+    <img src="../img/download.png" alt="Lifestyle Changes" height="250px">
+</section>
+
+<section>
+    <h2>Conclusion</h2>
+    <p>
+        A healthy lifestyle is the foundation of a happy and successful life.
+        By adopting simple and positive habits, individuals can improve sleep,
+        maintain high energy levels, and enjoy a better quality of life.
+        Consistency and self-care are the keys to long-lasting health.
+    </p>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+
+</body>
+</html>

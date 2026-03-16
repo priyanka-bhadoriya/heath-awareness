@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mental Health</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f7fb;
+            line-height: 1.7;
+        }
+ /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+ .hero p{
+            color: white;
+        }
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/mental health.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+         header p{
+            
+            color: white;
+            text-align: center;
+        }
+        section {
+            padding:40px;
+            max-width: 1100px;
+            margin: auto;
+            background: white;
+            margin-bottom: 25px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color:#0b3d2e;
+            margin-bottom: 15px;                                
+            text-align: center;
+        }
+
+        p {
+            color: #333;
+            font-size: 16px;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        .img-box {
+            text-align: center;
+            margin: 25px 0;
+        }
+
+        .img-box img {
+            width: 80%;
+            max-width: 500px;
+            border-radius: 10px;
+        }
+
+        
+
+       /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+    /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+         <h1>Mental Health</h1>
+    <p>Stress Management, Mindfulness and Mental Wellness for a Balanced Mind</p>
+    </div>
+</div>
+
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Mental health is an important part of overall well-being and affects how people think, feel
+        and act in their daily lives. It also influences how individuals handle stress, relate to
+        others and make decisions. Good mental health helps people cope with challenges, work
+        productively and enjoy life.
+    </p>
+
+    <div class="img-box">
+        <img src="../image/Mental Health.jpg" alt="Mental Wellness" height="250px">
+    </div>
+
+    <p>
+        In today’s fast-paced world, stress, anxiety and emotional pressure are common problems.
+        Practicing mental wellness activities such as mindfulness, relaxation and positive thinking
+        can help maintain emotional balance and mental strength. Mental health is essential at every
+        stage of life, from childhood to adulthood.
+    </p>
+</section>
+
+<section>
+    <h2>Benefits of Good Mental Health</h2>
+    <p>Maintaining good mental health provides many benefits:</p>
+    <ul>
+        <li>Improves emotional stability and self-confidence</li>
+        <li>Helps manage stress, anxiety and negative thoughts</li>
+        <li>Enhances concentration, memory and decision-making</li>
+        <li>Promotes healthy relationships and social well-being</li>
+        <li>Boosts productivity and performance in daily activities</li>
+        <li>Improves overall quality of life and happiness</li>
+    </ul>
+
+    <div class="img-box">
+        <img src="../image/Benefits of Good Mental Health.jpg" alt="Peaceful Mind" height="250px">
+    </div>
+</section>
+
+<section>
+    <h2>Types of Mental Health Conditions</h2>                                      <ul>
+        <li><strong>Stress:</strong>Stress is a natural response to challenging situations. Short-term stress can be helpful,but long-term stress can affect mental and physical health if not managed properly.</li>
+        <li><strong>Anxiety Disorders:</strong> Anxiety disorders involve excessive fear or worry. Common types include generalized anxiety disorder, panic disorder and social anxiety.</li>
+        <li><strong>Depression:</strong> Depression is a mood disorder characterized by persistent sadness, low energy and loss of interest in daily activities.</li>
+        <li><strong>Emotional Well-Being:</strong> Emotional well-being refers to understanding and managing emotions effectively to maintain mental balance and resilience.</li>
+        <li><strong>Social Well-Being:</strong> Social well-being focuses on maintaining healthy relationships and feeling connected with others.</li>
+    </ul>                                                                          
+    
+</section>
+
+<section>
+    <h2>Mental Wellness Practices</h2>
+    <ul>
+        <li>Practicing mindfulness and meditation daily</li>
+        <li>Managing time effectively to reduce stress</li>
+        <li>Maintaining a healthy lifestyle with exercise and sleep</li>
+        <li>Expressing emotions through writing or talking</li>
+        <li>Engaging in hobbies and recreational activities</li>
+    </ul>
+
+    <div class="img-box">
+        <img src="../image/Mental Wellness Practices.jpg" alt="Mindfulness Meditation" height="250px">
+    </div>
+</section>
+
+<section>
+    <h2>Stress Management Techniques</h2>
+    <ul>
+        <li>Deep breathing and relaxation exercises</li>
+        <li>Regular physical activity and yoga</li>
+        <li>Positive thinking and self-care practices</li>
+        <li>Taking breaks and avoiding overwork</li>
+        <li>Seeking support from family, friends or professionals</li>
+    </ul>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+</body>
+</html>

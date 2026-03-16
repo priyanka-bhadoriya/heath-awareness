@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About Me | Samreen</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', Tahoma, sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#e6f2ef,#f7f8fc);
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* MAIN CARD */
+.wrapper{
+  width:95%;
+  max-width:1100px;
+  background:#fff;
+  border-radius:22px;
+  box-shadow:0 25px 50px rgba(0,0,0,0.15);
+  overflow:hidden;
+}
+
+/* HEADER */
+.header{
+  background:linear-gradient(135deg,#0b3d2e,#1f7a5f);
+  color:#fff;
+  padding:55px;
+  display:flex;
+  gap:45px;
+  align-items:center;
+}
+
+/* IMAGE */
+.profile-img img{
+  width:240px;
+  height:240px;
+  border-radius:50%;
+  border:6px solid #fff;
+  object-fit:cover;
+  box-shadow:0 12px 30px rgba(0,0,0,0.3);
+}
+
+/* BASIC INFO */
+.basic-info h1{
+  font-size:40px;
+  letter-spacing:1px;
+  margin-bottom:10px;
+}
+
+.basic-info h3{
+  font-weight:400;
+  opacity:0.9;
+  margin-bottom:18px;
+}
+
+.basic-info p{
+  line-height:1.8;
+  max-width:520px;
+}
+
+/* CONTENT */
+.content{
+  padding:50px;
+}
+
+/* SECTION TITLE */
+.section-title{
+  font-size:26px;
+  color:#0b3d2e;
+  margin-bottom:25px;
+  position:relative;
+}
+
+.section-title::after{
+  content:"";
+  width:70px;
+  height:4px;
+  background:#1f7a5f;
+  position:absolute;
+  left:0;
+  bottom:-8px;
+  border-radius:10px;
+}
+
+/* SKILLS */
+.skills{
+  margin-bottom:45px;
+}
+
+.skill-list{
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+  margin-top:30px;
+}
+
+.skill{
+  padding:12px 22px;
+  background:linear-gradient(135deg,#0b3d2e,#1f7a5f);
+  color:#fff;
+  border-radius:30px;
+  font-size:14px;
+  transition:.3s;
+}
+
+.skill:hover{
+  transform:translateY(-4px);
+  box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* CONTRIBUTION */
+.contribution{
+  background:#f3f8f6;
+  padding:30px;
+  border-radius:16px;
+  margin-bottom:45px;
+}
+
+.contribution p,
+.role p{
+  margin-top:18px;
+  line-height:1.8;
+  color:#444;
+}
+
+/* FOOTER */
+.footer{
+  background:linear-gradient(135deg,#0b3d2e,#1f7a5f);
+  color:#fff;
+  text-align:center;
+  padding:18px;
+  font-size:14px;
+}
+
+/* SCROLL ANIMATIONS */
+.reveal{
+  opacity:0;
+  transform:translateY(40px);
+  transition:all 0.9s ease;
+}
+
+.reveal-left{
+  opacity:0;
+  transform:translateX(-50px);
+  transition:all 0.9s ease;
+}
+
+.reveal-right{
+  opacity:0;
+  transform:translateX(50px);
+  transition:all 0.9s ease;
+}
+
+.reveal.active,
+.reveal-left.active,
+.reveal-right.active{
+  opacity:1;
+  transform:translate(0);
+}
+
+/* RESPONSIVE */
+@media(max-width:850px){
+  .header{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .basic-info p{
+    max-width:100%;
+  }
+}
+/* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+  <!-- HEADER -->
+  <div class="header reveal">
+    <div class="profile-img">
+      <img src="../image/sam.jpg" alt="Samreen">
+    </div>
+
+    <div class="basic-info">
+      <h1>SAMREEN</h1>
+      <h3>Web Designer & Frontend Developer</h3>
+      <p>
+        I create modern, responsive, and user-friendly websites
+        with a strong focus on clean design and performance.
+      </p>
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="content">
+
+    <!-- SKILLS -->
+    <div class="skills reveal-left">
+      <h2 class="section-title">Professional Skills</h2>
+      <div class="skill-list">
+        <div class="skill">MS Word</div>
+        <div class="skill">MS Excel</div>
+        <div class="skill">MS PowerPoint</div>
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div>
+      </div>
+    </div>
+
+    <!-- CONTRIBUTION -->
+    <div class="contribution reveal-right">
+      <h2 class="section-title">Website Contribution</h2>
+       <div class="skill">MY contribution to the website: css</div>
+       
+      
+    </div>
+
+    <!-- QUALIFICATION -->
+    <div class="role reveal">
+      <h2 class="section-title">Qualification</h2>
+      <p>
+        I am a 12th pass-out student from Government Girls Senior Secondary
+        School, Nand Nagri. Currently pursuing a Full Stack Developer course
+        from Arth Institute, Durgapuri.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    © 2026 Health Awareness Website | Designed by Samreen
+  </div>
+
+</div>
+
+<!-- SCROLL SCRIPT -->
+<script>
+function revealOnScroll(){
+  const reveals = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+  const windowHeight = window.innerHeight;
+
+  reveals.forEach(el => {
+    const elementTop = el.getBoundingClientRect().top;
+    if(elementTop < windowHeight - 120){
+      el.classList.add('active');
+    }
+  });
+}
+
+window.addEventListener('scroll', revealOnScroll);
+revealOnScroll();
+</script>
+
+</body>
+</html>

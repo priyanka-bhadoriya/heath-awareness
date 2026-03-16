@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Protein Foods</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f7fb;
+            color: #333;
+            line-height: 1.7;
+        }
+
+         /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+ .hero p{
+            color: white;
+        }
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/protein.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        section {
+            background: #ffffff;                                                                                                    
+            margin: 25px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+        }
+        
+        h2 {
+            color:#0b3d2e;
+            margin-bottom: 10px;                                
+            text-align: center;
+        }
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        ul {
+            margin-left: 25px;
+        }
+
+        /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+    /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>Protein Foods</h1>
+  <p>
+          Essential for muscle growth, repair, and maintaining body strength.
+        </p>
+    </div>
+</div>
+
+
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Protein foods are an essential part of a balanced diet.
+        Proteins are the building blocks of the body and play a
+        vital role in muscle growth, tissue repair, and maintaining strength.
+    </p>
+    <p>
+        Every cell in the human body contains protein.
+        Consuming adequate protein helps in growth, recovery,
+        and proper functioning of the body.
+    </p>
+    <img src="../image/Protein Foods1.jpg" alt="Protein Foods" height="250px">
+</section>
+
+<section>
+    <h2>What Are Proteins?</h2>
+    <p>
+        Proteins are macronutrients made up of amino acids.
+        These amino acids help build muscles, repair damaged tissues,
+        and support immune function.
+    </p>
+    <p>
+        Since the body cannot store protein like fats or carbohydrates,
+        it is important to consume protein-rich foods regularly.
+    </p>
+    <img src="../image/What Are Proteins.jpg" alt="Protein Nutrition" height="250px">
+</section>
+
+<section>
+    <h2>Types of Protein Foods</h2>
+    <ul>
+        <li><strong>Animal-Based Proteins:</strong> Eggs, milk, fish, chicken, meat</li>
+        <li><strong>Plant-Based Proteins:</strong> Beans, lentils, chickpeas, soy products</li>
+        <li><strong>Dairy Products:</strong> Milk, yogurt, cheese, paneer</li>
+        <li><strong>Nuts and Seeds:</strong> Almonds, peanuts, chia seeds, flaxseeds</li>
+        <li><strong>Whole Grains:</strong> Quinoa, oats, brown rice</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Benefits of Protein Foods</h2>
+    <ul>
+        <li>Supports muscle growth and repair</li>
+        <li>Strengthens bones and body tissues</li>
+        <li>Improves immunity and recovery</li>
+        <li>Helps maintain healthy body weight</li>
+        <li>Boosts energy levels and stamina</li>
+        <li>Supports overall body strength</li>
+    </ul>
+    <img src="../image/Benefits of Protein Foods.jpg" alt="Healthy Protein Diet" height="250px">
+</section>
+
+<section>
+    <h2>Role of Protein in Daily Diet</h2>
+    <p>
+        Protein should be included in every meal to support daily body functions.
+        It is especially important for children, athletes, and growing individuals.
+    </p>
+    <ul>
+        <li>Eat eggs or dairy products for breakfast</li>
+        <li>Include lentils, beans, or lean meat in lunch</li>
+        <li>Consume nuts and seeds as healthy snacks</li>
+        <li>Balance protein intake with carbohydrates and fats</li>
+    </ul>
+    <img src="../image/Role of Protein in Daily Diet.jpg" alt="Balanced Diet" height="250px">
+</section>
+
+<section>
+    <h2>Conclusion</h2>
+    <p>
+        Protein foods are essential for building a strong and healthy body.
+        They support muscle growth, repair tissues, and maintain overall strength.
+        Including a variety of protein-rich foods in the daily diet
+        ensures proper growth, energy, and long-term health.
+    </p>
+</section>
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+</body>
+</html>

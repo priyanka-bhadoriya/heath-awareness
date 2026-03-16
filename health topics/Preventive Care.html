@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Preventive Care</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f5f9ff;
+            color: #333;
+            line-height: 1.7;
+        }
+ /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+ .hero p{
+            color: white;
+        }
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/Preventive Care.jpeg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        section { 
+            background: #ffffff;
+            margin: 25px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color:#0b3d2e;
+            margin-bottom: 10px;                                
+            text-align: center;
+        }
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        ul {
+            margin-left: 25px;
+        }
+
+       /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+    /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+       <h1>Preventive Care</h1>
+    <p>Regular Checkups, Vaccinations, and Healthy Habits for Disease Prevention</p>
+    </div>
+</div>
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Preventive care refers to healthcare practices that help prevent diseases
+        before they become serious. It focuses on maintaining good health through
+        early detection, timely medical checkups, and healthy lifestyle habits.
+    </p>
+    <p>
+        Preventive care plays an important role in improving quality of life,
+        reducing medical costs, and increasing life expectancy.
+        Simple preventive measures can protect individuals from many health problems.
+    </p>
+    <img src="../image/Preventive Care.jpg" alt="Preventive Healthcare" height="250px">
+</section>
+
+<section>
+    <h2>What is Preventive Care?</h2>
+    <p>
+        Preventive care includes medical services and daily habits that reduce the risk
+        of illness and detect health issues early. These services help identify diseases
+        at an early stage when they are easier to treat.
+    </p>
+    <p>
+        Regular health screenings, vaccinations, and awareness of personal health
+        conditions are essential parts of preventive care.
+    </p>
+    <img src="../image/What is Preventive Care.jpg" alt="Health Checkup" height="250px">
+</section>
+
+<section>
+    <h2>Types of Preventive Care</h2>
+    <ul>
+        <li><strong>Primary Prevention:</strong> Prevents diseases before they occur through vaccinations and healthy habits.</li>
+        <li><strong>Secondary Prevention:</strong> Detects diseases early using screenings and regular checkups.</li>
+        <li><strong>Tertiary Prevention:</strong> Reduces complications of existing diseases through proper treatment.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Role of Regular Checkups</h2>
+    <p>
+        Regular medical checkups help monitor overall health and identify
+        potential health issues at an early stage.
+    </p>
+    <ul>
+        <li>Blood pressure and sugar level monitoring</li>
+        <li>Cholesterol and heart health tests</li>
+        <li>Dental and eye examinations</li>
+        <li>Early detection of chronic diseases</li>
+    </ul>
+    <img src="../image/Role of Regular Checkups.jpg" alt="Medical Checkup" height="250px">
+</section>
+
+<section>
+    <h2>Importance of Vaccinations</h2>
+    <p>
+        Vaccinations protect individuals from infectious diseases
+        by strengthening the immune system.
+        They also help prevent the spread of diseases in the community.
+    </p>
+    <ul>
+        <li>Prevents life-threatening diseases</li>
+        <li>Protects children and adults</li>
+        <li>Builds community immunity</li>
+        <li>Reduces healthcare costs</li>
+    </ul>
+    <img src="../image/Importance of Vaccinations.jpg" alt="Vaccination" height="250px">
+</section>
+
+<section>
+    <h2>Healthy Habits for Disease Prevention</h2>
+    <p>
+        Healthy daily habits play a vital role in preventive care.
+        These habits strengthen the immune system and maintain overall well-being.
+    </p>
+    <ul>
+        <li>Eating a balanced and nutritious diet</li>
+        <li>Regular physical exercise</li>
+        <li>Getting adequate sleep</li>
+        <li>Maintaining personal hygiene</li>
+        <li>Avoiding smoking and excessive alcohol</li>
+    </ul>
+    <img src="../image/Healthy Habits for Disease Prevention.jpg" alt="Healthy Habits" height="250px">
+</section>
+
+<section>
+    <h2>Benefits of Preventive Care</h2>
+    <ul>
+        <li>Prevents serious illnesses and complications</li>
+        <li>Improves quality of life</li>
+        <li>Reduces healthcare expenses</li>
+        <li>Promotes long-term health and wellness</li>
+        <li>Increases life expectancy</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Conclusion</h2>
+    <p>
+        Preventive care is the foundation of a healthy life.
+        By adopting regular checkups, timely vaccinations,
+        and healthy lifestyle habits, individuals can prevent diseases
+        and lead a longer, healthier, and happier life.
+    </p>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+</body>
+</html>

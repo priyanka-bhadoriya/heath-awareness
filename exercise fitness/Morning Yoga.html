@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Morning Yoga</title>
+    <style> 
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4fbf9;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        /* ===== NAVBAR STYLE ===== */
+
+ /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+ .hero p{
+            color: white;
+        }
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/Morning Yoga.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+
+
+        section {
+            background: #ffffff;
+            margin: 25px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {text-align:center ;
+            color:#0b3d2e;
+            margin-bottom: 10px;
+        }
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        ul {
+            margin-left: 25px;
+        }
+
+       /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+    /* ================= MEDIA QUERY ================= */
+
+/* Tablet */
+
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+}
+
+nav ul{
+    gap:20px;
+}
+
+.hero{
+    height:350px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:20px;
+    padding:25px;
+}
+
+}
+
+/* Mobile */
+
+@media (max-width:600px){
+
+header{
+    flex-direction:column;
+    text-align:center;
+    padding:15px;
+}
+
+nav ul{
+    flex-direction:column;
+    gap:12px;
+    margin-top:10px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:15px;
+    padding:20px;
+}
+
+h2{
+    font-size:22px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>Morning Yoga</h1>
+    <p>Improving Flexibility, Balance, Breathing, and Mental Peace</p>
+    </div>
+</div>
+
+
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Morning yoga is a healthy practice that helps prepare the body and mind
+        for the day ahead. It combines physical postures, breathing exercises,
+        and meditation to improve overall well-being.
+    </p>
+    <p>
+        Practicing yoga in the morning boosts energy levels,
+        increases flexibility, and creates mental calmness.
+        It is a natural way to start the day with positivity and focus.
+    </p>
+    <img src="../image/Morning Yoga1.jpg" alt="Morning Yoga">
+</section>
+
+<section>
+    <h2>What is Yoga?</h2>
+    <p>
+        Yoga is an ancient practice that originated in India.
+        It focuses on the connection between the body, mind, and breath.
+        Yoga improves physical strength, balance, and mental peace.
+    </p>
+    <p>
+        * Regular yoga practice helps reduce stress, improves posture,
+        and promotes a healthy lifestyle.
+    </p>
+    <img src="../image/What is Yoga.jpg" alt="Yoga Practice">
+</section>
+
+<section>
+    <h2>Types of Morning Yoga Practices</h2>
+    <ul>
+        <li><strong>Asanas (Postures):</strong> Improve flexibility, balance, and strength</li>
+        <li><strong>Pranayama:</strong> Breathing techniques that increase lung capacity</li>
+        <li><strong>Meditation:</strong> Helps calm the mind and improve concentration</li>
+        <li><strong>Surya Namaskar:</strong> A sequence of poses that energizes the body</li>
+        <li><strong>Stretching Yoga:</strong> Reduces stiffness and improves posture</li>
+    </ul>
+    <img src="../image/Types of Morning Yoga Practices.jpg" alt="Yoga Types">
+</section>
+
+<section>
+    <h2>Benefits of Morning Yoga</h2>
+    <ul>
+        <li>Improves flexibility and body balance</li>
+        <li>Enhances breathing and lung capacity</li>
+        <li>Boosts energy and metabolism</li>
+        <li>Reduces stress, anxiety, and depression</li>
+        <li>Improves focus and mental clarity</li>
+        <li>Promotes inner peace and relaxation</li>
+    </ul>
+    <img src="../image/Benefits of Morning Yoga.jpg" alt="Yoga Benefits">
+</section>
+
+<section>
+    <h2>Importance of Morning Yoga</h2>
+    <p>
+        Practicing yoga in the morning helps awaken the body naturally.
+        It improves blood circulation and prepares the muscles for daily activities.
+    </p>
+    <p>
+        Morning yoga also helps set a positive tone for the day,
+        improves discipline, and promotes long-term physical and mental health.
+    </p>
+</section>
+
+<section>
+    <h2>Conclusion</h2>
+    <p>
+        Morning yoga is a powerful practice that improves flexibility,
+        balance, breathing, and mental peace.
+        Making yoga a daily habit helps maintain physical fitness,
+        emotional stability, and a calm mind.
+        Even a few minutes of yoga every morning can create a healthy and happy life.
+    </p>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Strength Training</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        /* ===== NAVBAR STYLE ===== */
+
+ /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+ .hero p{
+            color: white;
+        }
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/Strength Training.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+
+        section {
+            background: #ffffff;
+            margin: 25px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {                                                                            text-align:center ;
+            color:#0b3d2e;
+            margin-bottom: 10px;
+        }
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        ul {
+            margin-left: 25px;
+        }
+
+        /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+    /* ================= MEDIA QUERY ================= */
+
+/* Tablet */
+
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+}
+
+nav ul{
+    gap:20px;
+}
+
+.hero{
+    height:350px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:20px;
+    padding:25px;
+}
+
+}
+
+/* Mobile */
+
+@media (max-width:600px){
+
+header{
+    flex-direction:column;
+    text-align:center;
+    padding:15px;
+}
+
+nav ul{
+    flex-direction:column;
+    gap:12px;
+    margin-top:10px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:15px;
+    padding:20px;
+}
+
+h2{
+    font-size:22px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+      <h1>Strength Training</h1>
+    <p>Building Muscle Strength, Endurance, and Overall Fitness</p>
+    </div>
+</div>
+
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Strength training is a form of physical exercise that focuses on
+        improving muscle strength, endurance, and power.
+        It involves using resistance to make muscles work harder.
+    </p>
+    <p>
+        Resistance can come from body weight, free weights,
+        resistance bands, or gym machines.
+        Strength training is suitable for people of all ages
+        and plays a key role in maintaining physical fitness.
+    </p>
+    <img src="../image/Strength Training.jpg" alt="Strength Training" height="250px">
+</section>
+
+<section>
+    <h2>What is Strength Training?</h2>
+    <p>
+        Strength training involves exercises that cause muscles
+        to contract against resistance.
+        This helps build muscle mass, strengthen bones,
+        and improve overall body performance.
+    </p>
+    <p>
+        It is also known as resistance training or weight training
+        and can be performed at home or in a gym.
+    </p>
+    <img src="../image/Strength Training4.jpg" alt="Weight Training" height="250px">
+</section>
+
+<section>
+    <h2>Types of Strength Training</h2>
+    <ul>
+        <li><strong>Bodyweight Training:</strong> Push-ups, squats, lunges, planks</li>
+        <li><strong>Free Weights:</strong> Dumbbells, barbells, kettlebells</li>
+        <li><strong>Resistance Bands:</strong> Elastic bands for controlled resistance</li>
+        <li><strong>Machine-Based Training:</strong> Gym equipment for targeted muscles</li>
+        <li><strong>Functional Training:</strong> Exercises that improve daily movements</li>
+    </ul>
+    <img src="../image/Strength Training1.jpg" alt="Types of Strength Training" height="250px">
+</section>
+
+<section>
+    <h2>Benefits of Strength Training</h2>
+    <ul>
+        <li>Builds muscle strength and endurance</li>
+        <li>Improves bone density and joint health</li>
+        <li>Boosts metabolism and helps in weight management</li>
+        <li>Enhances posture and body balance</li>
+        <li>Reduces risk of injuries</li>
+        <li>Improves confidence and mental well-being</li>
+    </ul>
+    <img src="../image/Strength Training2.jpg" alt="Fitness Benefits" height="250px">
+</section>
+
+<section>
+    <h2>Importance of Strength Training</h2>
+    <p>
+        Strength training helps maintain muscle mass as we age
+        and improves overall physical performance.
+        It supports daily activities like lifting, walking, and bending.
+    </p>
+    <p>
+        Regular strength training also helps prevent lifestyle diseases,
+        improves heart health, and enhances overall quality of life.
+    </p>
+</section>
+
+<section>
+    <h2>Conclusion</h2>
+    <p>
+        Strength training is an essential part of a healthy fitness routine.
+        It builds strong muscles, improves endurance, and enhances body strength.
+        Including strength training exercises regularly helps maintain
+        physical fitness, confidence, and long-term health.
+    </p>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+
+</body>
+</html>

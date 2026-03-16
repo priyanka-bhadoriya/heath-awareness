@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cat–Cow Pose (Marjaryasana–Bitilasana)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            font-family: Arial, sans-serif;
+            background:#f4f9ff;
+            color:#333;
+        }
+
+        /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/cat cow pose.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        h1{
+            text-align:center;
+            color:#0b3d2e;
+            margin-bottom:20px;
+        }
+
+        h2{
+            color:#0b3d2e;
+            
+            margin-top:25px;
+        }
+
+        p{
+            line-height:1.7;
+            margin-top:10px;
+        }
+
+        ul{
+            margin-top:10px;
+            padding-left:20px;
+        }
+
+        ul li{
+            margin-bottom:8px;
+        }
+
+        .info-box{
+            background:#eaf2ff;
+            border-left:5px solid #3b6ea5;
+            padding:15px;
+            margin-top:15px;
+            border-radius:6px;
+        }
+        section{
+            background:white;
+            margin:20px;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+       /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }  .hero h1{
+            color: white;
+        }
+        /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<div class="container">
+
+    
+
+   
+    <!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+       <h1>Cat–Cow Pose (Marjaryasana–Bitilasana)</h1>
+       
+    </div>
+</div>
+
+    <section>
+    <h2>Introduction</h2>
+    <p>
+        Cat–Cow Pose is a gentle and flowing yoga movement that combines two poses:
+        Marjaryasana (Cat Pose) and Bitilasana (Cow Pose). It involves moving the
+        spine through flexion and extension while synchronizing movement with breath.
+        This pose is excellent for improving spinal flexibility, relieving back
+        tension, and promoting relaxation.
+    </p>
+</section>
+    <section>
+    <h2>Health Benefits of Cat–Cow Pose</h2>
+    <ul>
+        <li>Improves spine flexibility and mobility</li>
+        <li>Relieves back, neck, and shoulder tension</li>
+        <li>Enhances posture and spinal alignment</li>
+        <li>Improves blood circulation in the spine</li>
+        <li>Reduces stress and calms the mind</li>
+        <li>Improves digestion by massaging abdominal organs</li>
+        <li>Helps release stiffness caused by long sitting</li>
+    </ul>
+</section>
+    <section>
+    <h2>Best Time to Practice Cat–Cow Pose</h2>
+
+    <div class="info-box">
+        <p><strong>Morning:</strong><br>
+        Morning is the best time to practice Cat–Cow Pose.
+        Practicing on an empty stomach helps wake up the spine,
+        improve flexibility, and prepare the body for the day.</p>
+    </div>
+
+    <div class="info-box">
+        <p><strong>Afternoon:</strong><br>
+        Afternoon practice is not recommended after meals.
+        If needed, practice only after 4–5 hours of eating
+        to avoid discomfort.</p>
+    </div>
+
+    <div class="info-box">
+        <p><strong>Evening:</strong><br>
+        Evening practice is beneficial as it releases tension
+        from the back and neck after a long day and helps
+        relax the body.</p>
+    </div>
+
+    <div class="info-box">
+        <p><strong>Night:</strong><br>
+        Practicing at night is generally safe if done gently,
+        but avoid doing it immediately before sleep as it may
+        increase body awareness.</p>
+    </div>
+</section>
+    <section>
+    <h2>Eating Time & Precautions</h2>
+    <ul>
+        <li>Best practiced on an empty or light stomach</li>
+        <li>Avoid practicing immediately after meals</li>
+        <li>Wait at least 4 hours after heavy food</li>
+        <li>Drink water 10–15 minutes before practice</li>
+    </ul>
+</section>
+<section>
+    <h2>Cat–Cow Pose for Different Body Types</h2>
+
+    <p>
+        <strong>For Overweight (Fatty) People:</strong><br>
+        Cat–Cow Pose is very safe and beneficial for overweight people.
+        It gently stretches the spine, improves flexibility, and reduces
+        stiffness without putting pressure on joints.
+    </p>
+
+    <p>
+        <strong>For Slim (Thin) People:</strong><br>
+        Slim people can practice this pose to maintain spinal health,
+        improve posture, and relax muscles. It also helps reduce stress
+        and improves breathing awareness.
+    </p>
+</section>
+    <section>
+    <h2>When Cat–Cow Pose May Be Harmful</h2>
+    <ul>
+        <li>Avoid if you have severe back or neck injury</li>
+        <li>People with spinal surgery should consult a doctor</li>
+        <li>Do not force movements; move gently with breath</li>
+        <li>Stop if pain or discomfort occurs</li>
+    </ul>
+</section>
+    <section>
+    <h2>Conclusion</h2>
+    <p>
+        Cat–Cow Pose is a simple yet powerful yoga movement that keeps
+        the spine flexible and healthy. When practiced regularly at the
+        right time, it relieves back tension, improves posture, and
+        promotes relaxation for both overweight and slim individuals.
+    </p>
+</section>
+    
+  
+</div>
+ <!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+</body>
+</html>

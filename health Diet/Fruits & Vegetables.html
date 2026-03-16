@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise & Fitness</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f2f6f8;
+            line-height: 1.7;
+        }
+
+          /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:450px;
+            background:url("../photos/ecercise & fitnees.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+    header p{
+            
+            color: white;
+            text-align: center;
+        }     
+        section {
+            padding: 40px;
+            max-width: 1100px;
+            margin: auto;
+            background: white;
+            margin-bottom: 25px;
+            border-radius: 8px;
+        }
+
+        h2 { 
+            color:#0b3d2e;
+            margin-bottom: 15px;                                
+            text-align: center;
+        }
+
+        p {
+            color:black;
+            font-size: 16px;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        .img-box {
+            text-align: center;
+            margin: 25px 0;
+        }
+
+        .img-box img {
+            width: 80%;
+            max-width: 500px;
+            border-radius: 10px;
+        }
+
+        
+        /* FOOTER */
+    footer{ 
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+     .hero p{
+            color: white;
+        }
+        /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+ 
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+         <h1>Cardio Exercise</h1>
+  <p>• Eat Healthy • Stay Fit • Live Awesome</p>
+    </div>
+</div>
+
+
+
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Exercise and fitness are essential components of a healthy lifestyle. Exercise refers to any
+        physical activity that improves or maintains physical fitness, overall health and wellness.
+        Regular physical activity helps strengthen muscles, improve endurance, increase flexibility
+        and maintain a healthy body weight.
+    </p>
+
+    <div class="img-box">
+        <img src="../image/Exercise & Fitness.jpg" alt="Exercise and Fitness">
+    </div>
+
+    <p>
+        In modern life, many people spend long hours sitting, which leads to health problems such as
+        obesity, weak muscles and stress. Fitness activities help reduce these risks and improve both
+        physical and mental well-being. Exercise is important for people of all ages to stay active,
+        energetic and disease-free.
+    </p>
+</section>
+
+<section>
+    <h2>Benefits of Exercise & Fitness</h2>
+    <p>Regular exercise provides numerous health benefits:</p>
+    <ul>
+        <li>Improves strength, stamina and flexibility</li>
+        <li>Helps maintain a healthy body weight</li>
+        <li>Reduces the risk of heart disease, diabetes and obesity</li>
+        <li>Boosts immunity and overall energy levels</li>
+        <li>Improves mental health and reduces stress and anxiety</li>
+        <li>Enhances sleep quality and daily productivity</li>
+    </ul>
+
+    <div class="img-box">
+        <img src="../image/Benefits of Exercise & Fitness.png" alt="Workout Benefits">
+    </div>
+</section>
+
+<section>
+    <h2>Types of Exercise</h2>
+    <ul>
+        <li><strong>Aerobic Exercise:</strong>Aerobic exercises include activities such as walking, running, cycling and swimming.These exercises increase heart rate and improve cardiovascular health and endurance.</li>
+        <li><strong>Strength Training:</strong>Strength training involves lifting weights or using body weight to build muscles.Examples include push-ups, squats, weightlifting and resistance band exercises.</li>
+        <li><strong>Flexibility Exercises:</strong>Flexibility exercises such as stretching and yoga help improve range of motion, reduce muscle stiffness and prevent injuries.</li>
+        <li><strong>Balance Exercises:</strong>Balance exercises help improve stability and coordination. Activities like yoga, tai chi and standing on one leg are useful for balance training.</li>
+        <li><strong>High-Intensity Interval Training (HIIT):</strong>HIIT involves short bursts of intense exercise followed by rest. It helps burn calories, improve endurance and save time.</li>
+    </ul>                                                      
+    
+</section>
+
+<section>
+    <h2>Fitness Routines and Physical Activities</h2>
+    <ul>
+        <li>Morning walks or jogging for cardiovascular fitness</li>
+        <li>Gym workouts for strength and muscle development</li>
+        <li>Yoga and stretching for flexibility and relaxation</li>
+        <li>Sports activities like football, badminton or basketball</li>
+        <li>Home workouts for convenience and consistency</li>
+    </ul>
+
+    <div class="img-box">
+        <img src="../image/Fitness Routines and Physical Activities.jpg" alt="Fitness Routine">
+    </div>
+</section>
+
+<section>
+    <h2>Tips for a Healthy Fitness Lifestyle</h2>
+    <ul>
+        <li>Exercise regularly for at least 30 minutes a day</li>
+        <li>Warm up before workouts and cool down afterward</li>
+        <li>Maintain proper posture during exercises</li>
+        <li>Stay hydrated and eat a balanced diet</li>
+        <li>Get enough rest and sleep for recovery</li>
+    </ul>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+
+</body>
+</html>

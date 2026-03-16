@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Running Benefits</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            font-family: Arial, sans-serif;
+            background:#f5f7fb;
+        }
+
+         /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+ .hero p{
+            color: white;
+        }
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/Running.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        section{
+            background:white;
+            margin:20px;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color:#0b3d2e;
+            margin-bottom:10px;
+        }
+
+        p{
+            color:#333;
+            line-height:1.7;
+        }
+
+        ul{
+            margin-left:20px;
+        }
+
+        li{
+            margin-bottom:8px;
+        }
+
+        /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    }
+    
+/* ================= MEDIA QUERY ================= */
+
+/* Tablet */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+}
+
+nav ul{
+    gap:20px;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+/* Mobile */
+@media (max-width:768px){
+
+header{
+    flex-direction:column;
+    gap:15px;
+    padding:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:30px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+footer{
+    font-size:16px;
+}
+
+}
+
+/* Small Mobile */
+@media (max-width:480px){
+
+.logo{
+    font-size:20px;
+}
+
+nav ul li a{
+    font-size:14px;
+}
+
+.hero{
+    height:200px;
+}
+
+.hero-content h1{
+    font-size:24px;
+}
+
+.hero-content p{
+    font-size:14px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+}
+
+    </style>
+</head>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+    
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+        <    <h1>Running</h1>
+    <p>Boosts Stamina, Strengthens the Heart, and Burns Calories Efficiently</p>
+
+
+    </div>
+</div>
+
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Running is one of the most effective and simple physical exercises.
+        It improves cardiovascular health, increases stamina, and helps
+        burn calories. Regular running keeps the body active, improves
+        mental health, and strengthens muscles.
+    </p>
+</section>
+
+<section>
+    <h2>Health Benefits of Running</h2>
+    <ul>
+        <li>Improves heart health</li>
+        <li>Boosts stamina and endurance</li>
+        <li>Helps in weight loss</li>
+        <li>Strengthens muscles and bones</li>
+        <li>Reduces stress and anxiety</li>
+        <li>Improves lung capacity</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Best Time for Running</h2>
+
+    <p><b>Morning:</b>  
+        Morning running is highly beneficial. It boosts metabolism,
+        improves focus, and helps burn fat efficiently throughout the day.
+    </p>
+
+    <p><b>Afternoon:</b>  
+        Running in the afternoon is less common but can be effective
+        if the body is well-hydrated and rested.
+    </p>
+
+    <p><b>Evening:</b>  
+        Evening running is also a good option. Muscles are more flexible,
+        and it helps release stress after a long day.
+    </p>
+
+    <p><b>Night:</b>  
+        Running late at night is not recommended as it may disturb sleep
+        and increase the risk of injury due to low visibility.
+    </p>
+</section>
+
+<section>
+    <h2>Running for Different Body Types</h2>
+
+    <p><b>For Overweight (Fatty) People:</b>  
+        Running is very beneficial for overweight people.
+        It helps burn calories, reduce body fat, and improve heart health.
+        Slow jogging is recommended initially.
+    </p>
+
+    <p><b>For Slim (Thin) People:</b>  
+        Slim people can also run regularly.
+        It improves stamina, muscle strength, and overall fitness
+        without causing unhealthy weight loss.
+    </p>
+</section>
+
+<section>
+    <h2>When Running May Be Harmful</h2>
+    <ul>
+        <li>Running without warm-up may cause injury</li>
+        <li>Overrunning can lead to joint pain</li>
+        <li>Running at night may disturb sleep</li>
+        <li>People with medical conditions should consult a doctor</li>
+    </ul>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+
+</body>
+</html>

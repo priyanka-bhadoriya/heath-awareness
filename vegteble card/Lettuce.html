@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lettuce Benefits</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            font-family: Arial, sans-serif;
+            background:#f2f8f3;
+        }
+
+        /* ===== NAVBAR STYLE ===== */
+
+header{
+    background:#0b3d2e;
+    padding:18px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+ .hero p{
+            color: white;
+        }
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* Remove bullets */
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:35px;
+}
+
+/* Menu links */
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    font-weight:500;
+    padding:8px 0;
+    position:relative;
+    transition:0.3s;
+}
+
+/* Hover underline effect */
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#90ee90;
+    left:0;
+    bottom:-4px;
+    transition:0.3s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+nav ul li a:hover{
+    color:#90ee90;
+}
+
+
+        /* HERO IMAGE */
+        .hero{
+            position:relative;
+            width:100%;
+            height:300px;
+            background:url("../photos/lettuce.jpg") center/cover no-repeat;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero::before{
+            content:"";
+            position:absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position:relative;
+            z-index:2;
+        }
+
+        .hero-content h1{
+            font-size:48px;
+            margin-bottom:15px;
+        }
+
+        .hero-content p{
+            font-size:20px;
+        }
+
+
+        section{
+            background:white;
+            margin:20px;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color:#0b3d2e;
+            margin-bottom:10px;
+        }
+
+        p{
+            color:#333;
+            line-height:1.7;
+        }
+
+        ul{
+            margin-left:20px;
+        }
+
+        li{
+            margin-bottom:8px;
+        }
+
+      /* FOOTER */
+    footer{
+      background:#0b3d2e;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      font-size:20px;
+    } 
+    /* ================= MEDIA QUERY ================= */
+
+/* Tablet Screen */
+@media (max-width:992px){
+
+header{
+    padding:15px 30px;
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:36px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+section{
+    margin:15px;
+}
+
+}
+
+
+/* Mobile Screen */
+@media (max-width:600px){
+
+header{
+    padding:12px 20px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+nav ul{
+    flex-direction:row;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero{
+    height:220px;
+}
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+section{
+    margin:10px;
+    padding:15px;
+}
+
+h2{
+    font-size:20px;
+}
+
+p{
+    font-size:15px;
+}
+
+footer{
+    font-size:16px;
+    padding:18px;
+}
+
+}
+ 
+    </style>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+      <i>🌿</i>
+      HEALTH AWARENESS
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/about.html">About</a></li>
+        <li><a href="../html/Health Topics.html">Health Topics</a></li>
+        <li><a href="../html/Healthy Diet.html">Healthy Diet</a></li>
+        <li><a href="../html/Exercise & Fitness.html">Exercise & Fitness</a></li>
+        <li><a href="../html/Calculators.html">Calculators</a></li>
+        <li><a href="../html/Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- HERO IMAGE WITH TEXT -->
+<div class="hero">
+    <div class="hero-content">
+     <h1>Lettuce</h1>
+    <p>Low-Calorie Leafy Green, Great for Salads and Wraps</p>
+    </div>
+</div>
+
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Lettuce is a popular leafy green vegetable widely used in salads,
+        sandwiches, and wraps. It is low in calories and high in water content,
+        making it a refreshing and healthy food choice. Lettuce provides essential
+        vitamins and minerals that support overall health.
+    </p>
+</section>
+
+<section>
+    <h2>Nutritional Value of Lettuce</h2>
+    <p>
+        Lettuce is rich in vitamin A, vitamin K, folate, fiber,
+        and antioxidants. It contains very few calories and no fat,
+        making it ideal for weight management.
+    </p>
+</section>
+
+<section>
+    <h2>Health Benefits of Lettuce</h2>
+    <ul>
+        <li>Supports digestion</li>
+        <li>Helps in weight loss</li>
+        <li>Keeps the body hydrated</li>
+        <li>Improves skin health</li>
+        <li>Supports heart health</li>
+        <li>Promotes better sleep</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Best Time to Eat Lettuce</h2>
+
+    <p><b>Morning:</b>  
+        Eating lettuce in the morning is beneficial. It keeps the body light,
+        improves digestion, and provides freshness to start the day.
+    </p>
+
+    <p><b>Afternoon:</b>  
+        Lettuce is ideal for lunch. It helps control appetite and keeps
+        energy levels balanced.
+    </p>
+
+    <p><b>Evening:</b>  
+        Lettuce can be eaten in the evening as part of a light salad,
+        but heavy dressings should be avoided.
+    </p>
+
+    <p><b>Night:</b>  
+        Eating lettuce at night is generally safe in small amounts,
+        but large portions may cause bloating in some people.
+    </p>
+</section>
+
+<section>
+    <h2>Lettuce for Different Body Types</h2>
+
+    <p><b>For Overweight (Fatty) People:</b>  
+        Lettuce is excellent for overweight people because it is low in calories
+        and helps control hunger, supporting weight loss.
+    </p>
+
+    <p><b>For Slim (Thin) People:</b>  
+        Slim people can eat lettuce regularly. It provides hydration,
+        vitamins, and supports overall health.
+    </p>
+</section>
+
+<section>
+    <h2>When Lettuce May Be Harmful</h2>
+    <ul>
+        <li>Eating too much raw lettuce may cause bloating</li>
+        <li>Unwashed lettuce may carry bacteria</li>
+        <li>Excess consumption at night may disturb digestion</li>
+    </ul>
+</section>
+
+<!-- FOOTER -->
+  <footer>
+    ©💗2026 Health Awareness | Information only, not medical advice
+  </footer>
+</body>
+</html>
